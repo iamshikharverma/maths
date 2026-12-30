@@ -29,6 +29,15 @@ from verify_all_decks import (
 )
 from verify_math import run_all_checks as verify_diffeq
 from detailed_steps import DETAILED_STEPS
+from imported_de_diff_vec import (
+    IMPORTED_DE_CARDS,
+    IMPORTED_DIFF_CARDS,
+    IMPORTED_VEC_CARDS,
+)
+from imported_int_lim import (
+    IMPORTED_INT_CARDS,
+    IMPORTED_LIM_CARDS,
+)
 
 PRIORITY_TAGS = ("in-syllabus", "exam-extra", "optional-ncert")
 
@@ -182,7 +191,7 @@ def main():
 
     de_cards = prepare_cards(
         deck_id="diffeq-ch9",
-        raw_cards=CARDS_PART_1 + CARDS_PART_2,
+        raw_cards=CARDS_PART_1 + CARDS_PART_2 + IMPORTED_DE_CARDS,
         remove_ids=de_remove,
         subdeck_remap=de_subdeck_remap,
         card_subdeck_override=de_card_override,
@@ -257,7 +266,7 @@ def main():
 
     diff_cards = prepare_cards(
         deck_id="differentiability-ch5",
-        raw_cards=DIFF_CARDS,
+        raw_cards=DIFF_CARDS + IMPORTED_DIFF_CARDS,
         remove_ids=diff_remove,
         subdeck_remap=diff_subdeck_remap,
         card_subdeck_override=diff_card_override,
@@ -313,7 +322,7 @@ def main():
 
     int_cards = prepare_cards(
         deck_id="integrals-ch7",
-        raw_cards=INT_CARDS,
+        raw_cards=INT_CARDS + IMPORTED_INT_CARDS,
         remove_ids=int_remove,
         priority_fn=int_priority,
     )
@@ -361,7 +370,7 @@ def main():
 
     lim_cards = prepare_cards(
         deck_id="limits-derivatives-ch12",
-        raw_cards=LIM_CARDS,
+        raw_cards=LIM_CARDS + IMPORTED_LIM_CARDS,
         remove_ids=lim_remove,
         priority_fn=lim_priority,
     )
@@ -423,7 +432,7 @@ def main():
 
     vec_cards = prepare_cards(
         deck_id="vector-algebra-ch10",
-        raw_cards=VEC_CARDS,
+        raw_cards=VEC_CARDS + IMPORTED_VEC_CARDS,
         remove_ids=vec_remove,
         subdeck_remap=vec_subdeck_remap,
         priority_fn=vec_priority,

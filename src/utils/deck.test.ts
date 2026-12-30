@@ -15,14 +15,14 @@ import {
 
 test('all 5 decks enforce structural requirements (<= 6 subdecks, no FrontSide, unique IDs)', () => {
   assert.equal(ALL_DECKS.length, 5);
-  assert.equal(TOTAL_CARDS_ALL_DECKS, 273);
+  assert.equal(TOTAL_CARDS_ALL_DECKS, 409);
 
   const expectedCounts: Record<string, { cards: number; subdecks: number }> = {
-    'diffeq-ch9': { cards: 52, subdecks: 4 },
-    'differentiability-ch5': { cards: 43, subdecks: 3 },
-    'integrals-ch7': { cards: 71, subdecks: 6 },
-    'limits-derivatives-ch12': { cards: 56, subdecks: 6 },
-    'vector-algebra-ch10': { cards: 51, subdecks: 6 },
+    'diffeq-ch9': { cards: 70, subdecks: 4 },
+    'differentiability-ch5': { cards: 62, subdecks: 3 },
+    'integrals-ch7': { cards: 122, subdecks: 6 },
+    'limits-derivatives-ch12': { cards: 96, subdecks: 6 },
+    'vector-algebra-ch10': { cards: 59, subdecks: 6 },
   };
 
   for (const entry of ALL_DECKS) {
@@ -105,8 +105,8 @@ test('every card has exactly one syllabus priority tag matching expected totals'
     }
   }
   assert.deepEqual(totals, {
-    'in-syllabus': 201,
-    'exam-extra': 55,
+    'in-syllabus': 313,
+    'exam-extra': 79,
     'optional-ncert': 17,
   });
 });
@@ -114,11 +114,11 @@ test('every card has exactly one syllabus priority tag matching expected totals'
 test('cross-chapter prerequisite and method-selection cards are preserved across all 5 decks', () => {
   const prereqCount = ALL_DECKS.flatMap((d) => d.data.cards).filter((c) => c.tags.includes('prerequisite')).length;
   const methodCount = ALL_DECKS.flatMap((d) => d.data.cards).filter((c) => c.tags.includes('method-selection')).length;
-  assert.equal(prereqCount, 12, `expected 12 prerequisite cards, got ${prereqCount}`);
-  assert.equal(methodCount, 9, `expected 9 method-selection cards, got ${methodCount}`);
+  assert.equal(prereqCount, 15, `expected 15 prerequisite cards, got ${prereqCount}`);
+  assert.equal(methodCount, 14, `expected 14 method-selection cards, got ${methodCount}`);
 });
 
-test('every LaTeX expression and recall prompt across all 273 cards parses cleanly in KaTeX', () => {
+test('every LaTeX expression and recall prompt across all 409 cards parses cleanly in KaTeX', () => {
   let count = 0;
   const failures: string[] = [];
 
@@ -177,14 +177,14 @@ test('filterCards and computeProgressStats handle subdeck, priority, and mastery
     subdeck: '4. Linear Equations & I.F.',
     query: '',
   });
-  assert.equal(linearOnly.length, 19);
+  assert.equal(linearOnly.length, 24);
 
   const examExtraOnly = filterCards(diffEq.cards, {
     subdeck: 'all',
     priority: 'exam-extra',
     query: '',
   });
-  assert.equal(examExtraOnly.length, 19);
+  assert.equal(examExtraOnly.length, 24);
 
   const secQuery = filterCards(diffEq.cards, {
     subdeck: '4. Linear Equations & I.F.',
@@ -200,8 +200,8 @@ test('filterCards and computeProgressStats handle subdeck, priority, and mastery
     onlyUnmastered: true,
     masteredIds: mastered,
   });
-  assert.equal(unmastered.length, 16);
+  assert.equal(unmastered.length, 21);
 
   const stats = computeProgressStats(diffEq.cards, mastered);
-  assert.deepEqual(stats, { total: 52, mastered: 3, remaining: 49, percent: 6 });
+  assert.deepEqual(stats, { total: 70, mastered: 3, remaining: 67, percent: 4 });
 });
