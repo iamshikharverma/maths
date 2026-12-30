@@ -1,0 +1,6 @@
+{
+  "name": "Differential Equations Anki Deck",
+  "description": "273 deduplicated, syllabus-aligned Anki flashcards for MDM-MAT-751-301 (Introduction of Calculus) + Exam Paper Q1–Q26 across 5 downloadable fixed-dark .apkg decks with in-syllabus, exam-extra, and optional-ncert priority tags.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
