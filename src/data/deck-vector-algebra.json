@@ -1,48 +1,48 @@
 {
-  "parentDeck": "Vector Algebra (MDM-MAT-751-301 · Unit IV)",
-  "modelName": "Vectors Dark Formula Card",
+  "parentDeck": "Vector Algebra",
+  "modelName": "Vector Algebra Dark Formula Card",
   "downloadPath": "/vector-algebra-anki.apkg",
   "sourcePdf": "/assets/aistudio/vector-algebra-complete-study-material_a7008c00.pdf",
   "totalCards": 59,
   "subdecks": [
     {
       "name": "1. Position Vectors & Direction Cosines",
-      "fullName": "Vector Algebra (MDM-MAT-751-301 · Unit IV)::1. Position Vectors & Direction Cosines",
+      "fullName": "Vector Algebra::1. Position Vectors & Direction Cosines",
       "accent": "#38BDF8",
       "description": "Position vector, magnitude, direction cosines \\((l,m,n)\\), \\(l^2+m^2+n^2=1\\), unit vectors, and scalar scaling.",
       "count": 10
     },
     {
       "name": "2. Addition, Components & Collinearity",
-      "fullName": "Vector Algebra (MDM-MAT-751-301 · Unit IV)::2. Addition, Components & Collinearity",
+      "fullName": "Vector Algebra::2. Addition, Components & Collinearity",
       "accent": "#34D399",
       "description": "Triangle/parallelogram/polygon laws, \\(\\overrightarrow{P_1P_2}\\), distance, component ops, and collinearity.",
       "count": 12
     },
     {
       "name": "3. Midpoint Identities",
-      "fullName": "Vector Algebra (MDM-MAT-751-301 · Unit IV)::3. Midpoint Identities",
+      "fullName": "Vector Algebra::3. Midpoint Identities",
       "accent": "#FBBF24",
       "description": "Midpoint formula and Exam Paper Q23 & Q24 vector midpoint proofs.",
       "count": 3
     },
     {
       "name": "4. Dot Product & Projection",
-      "fullName": "Vector Algebra (MDM-MAT-751-301 · Unit IV)::4. Dot Product & Projection",
+      "fullName": "Vector Algebra::4. Dot Product & Projection",
       "accent": "#C084FC",
       "description": "\\(\\vec{a}\\cdot\\vec{b}\\), angle, perpendicularity, component form, scalar & vector projection, and Exam Paper Q25.",
       "count": 12
     },
     {
       "name": "5. Dot Identities",
-      "fullName": "Vector Algebra (MDM-MAT-751-301 · Unit IV)::5. Dot Identities",
+      "fullName": "Vector Algebra::5. Dot Identities",
       "accent": "#FB7185",
       "description": "\\(|\\vec{a}\\pm\\vec{b}|^2\\), \\(|\\vec{a}+\\vec{b}+\\vec{c}|^2\\), unit-vector distance, and Exam Paper Q10.",
       "count": 7
     },
     {
       "name": "6. Cross Product, Areas & Values",
-      "fullName": "Vector Algebra (MDM-MAT-751-301 · Unit IV)::6. Cross Product, Areas & Values",
+      "fullName": "Vector Algebra::6. Cross Product, Areas & Values",
       "accent": "#2DD4BF",
       "description": "\\(\\vec{a}\\times\\vec{b}\\), cyclic \\(\\hat{i},\\hat{j},\\hat{k}\\), determinant, Lagrange's identity, areas, distributivity, and Exam Paper Q26.",
       "count": 15

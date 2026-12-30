@@ -25,36 +25,6 @@ CLEAR_STEPS_DIFF: dict[str, list[tuple[str, str]]] = {
         (r"Differentiate the outer power \(\frac{1}{2}\): bring down \(\frac{1}{2}\) and subtract \(1\) from the exponent.", r"\frac{1}{2}(1 + \tan x)^{-1/2} = \frac{1}{2\sqrt{1 + \tan x}}"),
         (r"Multiply by the derivative of the inside \((1 + \tan x)\), which is \(\sec^2 x\).", r"y' = \frac{1}{2\sqrt{1 + \tan x}}\cdot \sec^2 x = \frac{\sec^2 x}{2\sqrt{1 + \tan x}}"),
     ],
-    "diff-027": [
-        (r"Differentiate both sides of \(x^2 + y^2 = 25\) with respect to \(x\); every \(y\)-term picks up \(\frac{dy}{dx}\) by the chain rule.", r"2x + 2y\frac{dy}{dx} = 0"),
-        (r"Isolate \(\frac{dy}{dx}\) by moving \(2x\) right and dividing by \(2y\).", r"\frac{dy}{dx} = -\frac{2x}{2y} = -\frac{x}{y}"),
-        (r"Plug in the point \((x, y) = (3, 4)\).", r"\frac{dy}{dx}\Big|_{(3,4)} = -\frac{3}{4}"),
-        (r"Quick geometry check: the radius from \((0,0)\) to \((3,4)\) has slope \(\frac{4}{3}\), and the tangent is perpendicular so its slope is \(-\frac{3}{4}\).", r"\frac{dy}{dx} = -\frac{3}{4}\quad \checkmark"),
-    ],
-    "diff-028": [
-        (r"Differentiate every term with respect to \(x\), applying the product rule to \(3axy\).", r"3x^2 + 3y^2\frac{dy}{dx} = 3a\left(y + x\frac{dy}{dx}\right)"),
-        (r"Divide every term by \(3\) to keep the algebra clean.", r"x^2 + y^2\frac{dy}{dx} = ay + ax\frac{dy}{dx}"),
-        (r"Group every \(\frac{dy}{dx}\) term on the left and everything else on the right.", r"(y^2 - ax)\frac{dy}{dx} = ay - x^2"),
-        (r"Divide by \((y^2 - ax)\) to isolate \(\frac{dy}{dx}\).", r"\frac{dy}{dx} = \frac{ay - x^2}{y^2 - ax}"),
-    ],
-    "diff-029": [
-        (r"Differentiate both sides with respect to \(x\), using the chain rule on \(\sin(x + y)\).", r"\frac{dy}{dx} = \cos(x + y)\cdot\left(1 + \frac{dy}{dx}\right)"),
-        (r"Expand the right side and move the \(\frac{dy}{dx}\) term to the left.", r"\bigl(1 - \cos(x + y)\bigr)\frac{dy}{dx} = \cos(x + y)"),
-        (r"Divide both sides by \(1 - \cos(x + y)\).", r"\frac{dy}{dx} = \frac{\cos(x + y)}{1 - \cos(x + y)}"),
-        (r"Plug in \(x + y = \frac{\pi}{3}\) (recall \(\cos\frac{\pi}{3} = \frac{1}{2}\)).", r"\frac{1/2}{1 - 1/2} = \frac{1/2}{1/2} = 1"),
-    ],
-    "diff-030": [
-        (r"Apply the product rule to \(xy = 12\) with respect to \(x\).", r"(1)\cdot y + x\cdot\frac{dy}{dx} = 0"),
-        (r"Move \(y\) to the right and divide by \(x\) to isolate \(\frac{dy}{dx}\).", r"\frac{dy}{dx} = -\frac{y}{x}"),
-        (r"Substitute the given point \((x, y) = (3, 4)\).", r"\frac{dy}{dx}\Big|_{(3,4)} = -\frac{4}{3}"),
-        (r"Quick check: from \(y = \frac{12}{x}\), \(y' = -\frac{12}{x^2}\), and at \(x = 3\) that gives \(-\frac{12}{9} = -\frac{4}{3}\).", r"-\frac{4}{3}\quad \checkmark"),
-    ],
-    "diff-031": [
-        (r"Differentiate every term of \(x^2 + xy + y^2 = 100\) (use the product rule on \(xy\)).", r"2x + \left(y + x\frac{dy}{dx}\right) + 2y\frac{dy}{dx} = 0"),
-        (r"Collect \(\frac{dy}{dx}\) terms on the left and plain terms on the right.", r"(x + 2y)\frac{dy}{dx} = -(2x + y)"),
-        (r"Solve for \(\frac{dy}{dx}\).", r"\frac{dy}{dx} = -\frac{2x + y}{x + 2y}"),
-        (r"Plug in \((x, y) = (2, 4)\) and reduce the fraction.", r"-\frac{2(2) + 4}{2 + 2(4)} = -\frac{8}{10} = -\frac{4}{5}"),
-    ],
     "diff-032": [
         (r"Recall the standard formula \(\frac{d}{du}(\sin^{-1}u) = \frac{1}{\sqrt{1 - u^2}}\) with \(u = x^2\).", r"\frac{dy}{dx} = \frac{1}{\sqrt{1 - (x^2)^2}}\cdot\frac{d}{dx}(x^2)"),
         (r"Simplify \((x^2)^2 = x^4\) inside the square root.", r"\frac{1}{\sqrt{1 - x^4}}"),

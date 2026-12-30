@@ -1,48 +1,48 @@
 {
-  "parentDeck": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)",
-  "modelName": "Limits Dark Formula Card",
+  "parentDeck": "Limits & Derivatives",
+  "modelName": "Limits & Derivatives Dark Formula Card",
   "downloadPath": "/limits-and-derivatives-anki.apkg",
   "sourcePdf": "/assets/aistudio/limits-and-derivatives-complete-study-material_f79ce2f0.pdf",
   "totalCards": 96,
   "subdecks": [
     {
       "name": "1. Limit Concept & Algebra",
-      "fullName": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)::1. Limit Concept & Algebra",
+      "fullName": "Limits & Derivatives::1. Limit Concept & Algebra",
       "accent": "#38BDF8",
       "description": "Limit existence (LHL = RHL), algebra of limits, \\(0/0\\) factor/cancel, modulus jump, and method-selection map.",
       "count": 14
     },
     {
       "name": "2. Algebraic Standard Limits",
-      "fullName": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)::2. Algebraic Standard Limits",
+      "fullName": "Limits & Derivatives::2. Algebraic Standard Limits",
       "accent": "#34D399",
       "description": "\\(\\frac{x^n-a^n}{x-a}\\), \\((1+x)^n\\), rational power limit ratios, square-root differences, and sum/diff of cubes.",
       "count": 11
     },
     {
       "name": "3. Trigonometric Limits & Identities",
-      "fullName": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)::3. Trigonometric Limits & Identities",
+      "fullName": "Limits & Derivatives::3. Trigonometric Limits & Identities",
       "accent": "#FBBF24",
       "description": "Sandwich theorem, \\(\\frac{\\sin x}{x}\\), \\(\\frac{\\tan x}{x}\\), \\(\\frac{1-\\cos x}{x^2}\\), shifts, and sum-to-product identities.",
       "count": 30
     },
     {
       "name": "4. Exp & Log Limits",
-      "fullName": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)::4. Exp & Log Limits",
+      "fullName": "Limits & Derivatives::4. Exp & Log Limits",
       "accent": "#C084FC",
       "description": "Standard limits for \\(\\frac{e^x-1}{x}\\), \\(\\frac{a^x-1}{x}\\), \\(\\frac{\\log(1+x)}{x}\\), and \\(\\frac{a^x-b^x}{x}\\).",
       "count": 9
     },
     {
       "name": "5. First Principle & Rate of Change",
-      "fullName": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)::5. First Principle & Rate of Change",
+      "fullName": "Limits & Derivatives::5. First Principle & Rate of Change",
       "accent": "#FB7185",
       "description": "Average vs. instantaneous rate, tangent slope, velocity, first principle, and \\((ax+b)^n\\).",
       "count": 12
     },
     {
       "name": "6. Derivative Rules & Trig Derivatives",
-      "fullName": "Limits and Derivatives (MDM-MAT-751-301 · Unit I)::6. Derivative Rules & Trig Derivatives",
+      "fullName": "Limits & Derivatives::6. Derivative Rules & Trig Derivatives",
       "accent": "#2DD4BF",
       "description": "Sum/difference, product, quotient, all six trigonometric derivatives, and \\((\\sin^n x)'\\).",
       "count": 20

@@ -231,9 +231,9 @@ def main():
     results.append(
         build_deck_package(
             deck_id="diffeq-ch9",
-            parent_deck="Differential Equations (MDM-MAT-751-301 · Unit III)",
+            parent_deck="Differential Equations",
             deck_desc="Introduction of Calculus Unit III (Order/Degree, Separable, Homogeneous) plus Linear DEs & I.F. for Exam Paper Q8 & Q21. Deduplicated; excludes word problems and partial fractions.",
-            model_name="DiffEq Dark Formula Card",
+            model_name="Differential Equations Dark Formula Card",
             subdeck_colors=de_colors,
             subdeck_descriptions=de_descs,
             cards=de_cards,
@@ -260,19 +260,21 @@ def main():
         # Off-syllabus parametric first derivatives
         "diff-061", "diff-062", "diff-063", "diff-064",
         "diff-065", "diff-066", "diff-067",
+        # Excluded implicit differentiation cards
+        "diff-027", "diff-028", "diff-029", "diff-030", "diff-031",
     }
     diff_colors = {
-        "1. Chain Rule & Implicit": DIFF_SUBDECK_COLORS["3. Chain Rule & Implicit"],
+        "1. Chain Rule": DIFF_SUBDECK_COLORS["3. Chain Rule & Implicit"],
         "2. Inverse Trig Derivatives": DIFF_SUBDECK_COLORS["4. Inverse Trig Derivatives"],
         "3. Exponential & Log Differentiation": DIFF_SUBDECK_COLORS["5. Exponential & Log Differentiation"],
     }
     diff_descs = {
-        "1. Chain Rule & Implicit": "2-link and 3-link chain rules, composite powers/roots, and implicit differentiation steps.",
+        "1. Chain Rule": "2-link and 3-link chain rules, composite powers/roots, and multi-layer trigonometric compositions.",
         "2. Inverse Trig Derivatives": "All six inverse-trig derivatives, Ch. 2 trig/substitution identities, and Exam Paper Q14.",
         "3. Exponential & Log Differentiation": r"\(e^x\), \(a^x\), \(\log x\), log laws, \(u^v\), \(x^x\), rule selection, and Exam Paper Q3, Q12 & Q13.",
     }
     diff_subdeck_remap = {
-        "3. Chain Rule & Implicit": "1. Chain Rule & Implicit",
+        "3. Chain Rule & Implicit": "1. Chain Rule",
         "4. Inverse Trig Derivatives": "2. Inverse Trig Derivatives",
         "5. Exponential & Log Differentiation": "3. Exponential & Log Differentiation",
     }
@@ -306,9 +308,9 @@ def main():
     results.append(
         build_deck_package(
             deck_id="differentiability-ch5",
-            parent_deck="Differentiability (MDM-MAT-751-301 · Unit I Extras)",
-            deck_desc="Chain rule, inverse-trig, exponential & logarithmic differentiation needed for Exam Paper Q3, Q12–Q14. Excludes continuity, 2nd-order derivatives, parametric curves, and duplicates in Limits.",
-            model_name="Differentiability Dark Formula Card",
+            parent_deck="Differentiation",
+            deck_desc="Chain rule, inverse-trig, exponential & logarithmic differentiation needed for Exam Paper Q3, Q12–Q14. Excludes continuity, implicit differentiation, 2nd-order derivatives, parametric curves, and duplicates in Limits.",
+            model_name="Differentiation Dark Formula Card",
             subdeck_colors=diff_colors,
             subdeck_descriptions=diff_descs,
             cards=diff_cards,
@@ -360,9 +362,9 @@ def main():
     results.append(
         build_deck_package(
             deck_id="integrals-ch7",
-            parent_deck="Integrals (MDM-MAT-751-301 · Unit II)",
+            parent_deck="Integration",
             deck_desc="Introduction of Calculus Unit II (Indefinite, Substitution, By Parts, Definite & Properties) plus Exam Paper Q4–Q6 & Q15–Q18. Excludes partial fractions and unused quadratic root formulas.",
-            model_name="Integrals Dark Formula Card",
+            model_name="Integration Dark Formula Card",
             subdeck_colors=INT_SUBDECK_COLORS,
             subdeck_descriptions=int_descs,
             cards=int_cards,
@@ -403,9 +405,9 @@ def main():
     results.append(
         build_deck_package(
             deck_id="limits-derivatives-ch12",
-            parent_deck="Limits and Derivatives (MDM-MAT-751-301 · Unit I)",
+            parent_deck="Limits & Derivatives",
             deck_desc="Introduction of Calculus Unit I (Limits, Rate of Change, First Principle, Trig & Rule-Based Derivatives) plus Exam Paper Q1, Q2 & Q11.",
-            model_name="Limits Dark Formula Card",
+            model_name="Limits & Derivatives Dark Formula Card",
             subdeck_colors=LIM_SUBDECK_COLORS,
             subdeck_descriptions=lim_descs,
             cards=lim_cards,
@@ -466,9 +468,9 @@ def main():
     results.append(
         build_deck_package(
             deck_id="vector-algebra-ch10",
-            parent_deck="Vector Algebra (MDM-MAT-751-301 · Unit IV)",
+            parent_deck="Vector Algebra",
             deck_desc="Introduction of Calculus Unit IV (Vectors, d.c.s/d.r.s, Types, Addition, Dot & Cross Products) plus Exam Paper Q9, Q10 & Q23–Q26. Deduplicated; non-midpoint section formula and unused extras removed.",
-            model_name="Vectors Dark Formula Card",
+            model_name="Vector Algebra Dark Formula Card",
             subdeck_colors=vec_colors,
             subdeck_descriptions=vec_descs,
             cards=vec_cards,

@@ -22,8 +22,8 @@ export interface DeckCollectionEntry {
 export const ALL_DECKS: DeckCollectionEntry[] = [
   {
     id: 'diffeq-ch9',
-    shortLabel: 'DiffEq · Unit III',
-    title: 'Differential Equations Anki Deck',
+    shortLabel: 'Differential Equations',
+    title: 'Differential Equations',
     eyebrow: 'MDM-MAT-751-301 · Unit III + Exam Paper Q7, Q8, Q19–Q22',
     description:
       'Order & degree, separable, homogeneous, and exam-tested linear DEs with core integrating factors, log anchors, method-selection maps, and Exam Paper Q7, Q8, Q19–Q22 worked solutions.',
@@ -36,22 +36,22 @@ export const ALL_DECKS: DeckCollectionEntry[] = [
   },
   {
     id: 'differentiability-ch5',
-    shortLabel: 'Diff Extras · Unit I',
-    title: 'Differentiability Anki Deck',
+    shortLabel: 'Differentiation',
+    title: 'Differentiation',
     eyebrow: 'MDM-MAT-751-301 · Unit I Exam Extras (Q3, Q12–Q14)',
     description:
-      'Chain rule, implicit differentiation, inverse-trig derivatives & Ch. 2 identities, exponential/logarithmic differentiation, rule-selection maps, and Exam Paper Q3, Q12–Q14 solutions.',
-    exclusionNote: 'Excludes continuity, 2nd-order derivatives, parametric curves, corner tests, and duplicates in Limits.',
+      'Chain rule, inverse-trig derivatives & Ch. 2 identities, exponential/logarithmic differentiation, rule-selection maps, and Exam Paper Q3, Q12–Q14 solutions.',
+    exclusionNote: 'Excludes continuity, implicit differentiation, 2nd-order derivatives, parametric curves, corner tests, and duplicates in Limits.',
     downloadFilename: 'differentiability-anki.apkg',
-    sizeKb: '32 KB',
+    sizeKb: '30 KB',
     accent: '#34d399',
     storageKey: 'anki_mastered_v1_differentiability_ch5',
     data: diffJson as unknown as DeckData,
   },
   {
     id: 'integrals-ch7',
-    shortLabel: 'Integrals · Unit II',
-    title: 'Integrals Anki Deck',
+    shortLabel: 'Integration',
+    title: 'Integration',
     eyebrow: 'MDM-MAT-751-301 · Unit II + Exam Paper Q4–Q6, Q15–Q18',
     description:
       'Standard integrals, substitutions, polynomial division, root-sign rules, method-selection maps, by-parts, FTC, properties P0–P6, and Exam Paper Q4–Q6, Q15–Q18 worked solutions.',
@@ -64,8 +64,8 @@ export const ALL_DECKS: DeckCollectionEntry[] = [
   },
   {
     id: 'limits-derivatives-ch12',
-    shortLabel: 'Limits & Deriv · Unit I',
-    title: 'Limits & Derivatives Anki Deck',
+    shortLabel: 'Limits & Derivatives',
+    title: 'Limits & Derivatives',
     eyebrow: 'MDM-MAT-751-301 · Unit I + Exam Paper Q1, Q2, Q11',
     description:
       'Standard algebraic, trig, exp & log limits, allied angles, sector/triangle areas, Sandwich Theorem proof, 0/0 method-selection map, first principles, derivative rules, and Exam Paper Q1, Q2, Q11.',
@@ -78,8 +78,8 @@ export const ALL_DECKS: DeckCollectionEntry[] = [
   },
   {
     id: 'vector-algebra-ch10',
-    shortLabel: 'Vectors · Unit IV',
-    title: 'Vector Algebra Anki Deck',
+    shortLabel: 'Vector Algebra',
+    title: 'Vector Algebra',
     eyebrow: 'MDM-MAT-751-301 · Unit IV + Exam Paper Q9, Q10, Q23–Q26',
     description:
       'Direction cosines, addition laws, collinearity, midpoint identities, dot & cross products, distributivity, dot-vs-cross strategy, areas, and Exam Paper Q9, Q10, Q23–Q26 proofs.',

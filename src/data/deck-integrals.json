@@ -1,48 +1,48 @@
 {
-  "parentDeck": "Integrals (MDM-MAT-751-301 · Unit II)",
-  "modelName": "Integrals Dark Formula Card",
+  "parentDeck": "Integration",
+  "modelName": "Integration Dark Formula Card",
   "downloadPath": "/integrals-anki.apkg",
   "sourcePdf": "/assets/aistudio/integrals-complete-study-material_0471e0ac.pdf",
   "totalCards": 122,
   "subdecks": [
     {
       "name": "1. Standard Integrals & Properties",
-      "fullName": "Integrals (MDM-MAT-751-301 · Unit II)::1. Standard Integrals & Properties",
+      "fullName": "Integration::1. Standard Integrals & Properties",
       "accent": "#38BDF8",
       "description": "Antiderivative rules, linearity, and all 13 standard indefinite integrals from Table 1.",
       "count": 25
     },
     {
       "name": "2. Substitution & Trig Integrals",
-      "fullName": "Integrals (MDM-MAT-751-301 · Unit II)::2. Substitution & Trig Integrals",
+      "fullName": "Integration::2. Substitution & Trig Integrals",
       "accent": "#34D399",
       "description": "Substitution rule, \\(\\tan/\\cot/\\sec/\\csc\\) integrals, power-reduction, and product-to-sum identities.",
       "count": 41
     },
     {
       "name": "3. Special Quadratic Integrals",
-      "fullName": "Integrals (MDM-MAT-751-301 · Unit II)::3. Special Quadratic Integrals",
+      "fullName": "Integration::3. Special Quadratic Integrals",
       "accent": "#FBBF24",
       "description": "Core quadratic forms: \\(\\frac{1}{x^2-a^2}\\), \\(\\frac{1}{a^2-x^2}\\), \\(\\frac{1}{x^2+a^2}\\), and \\(\\frac{1}{\\sqrt{a^2-x^2}}\\).",
       "count": 8
     },
     {
       "name": "4. Integration by Parts & Roots",
-      "fullName": "Integrals (MDM-MAT-751-301 · Unit II)::4. Integration by Parts & Roots",
+      "fullName": "Integration::4. Integration by Parts & Roots",
       "accent": "#C084FC",
       "description": "ILATE rule, \\(e^x[f+f']\\), cyclic \\(e^{ax}\\sin bx/\\cos bx\\), inverse-trig integrals, and Exam Paper Q5 & Q16.",
       "count": 15
     },
     {
       "name": "5. Definite Integrals & FTC",
-      "fullName": "Integrals (MDM-MAT-751-301 · Unit II)::5. Definite Integrals & FTC",
+      "fullName": "Integration::5. Definite Integrals & FTC",
       "accent": "#FB7185",
       "description": "Signed area meaning, FTC 1, FTC 2, limit-substitution rule, and Exam Paper Q17.",
       "count": 11
     },
     {
       "name": "6. Properties P0–P6 & Key Values",
-      "fullName": "Integrals (MDM-MAT-751-301 · Unit II)::6. Properties P0–P6 & Key Values",
+      "fullName": "Integration::6. Properties P0–P6 & Key Values",
       "accent": "#2DD4BF",
       "description": "Properties P0–P6, King's rule, even/odd cancellations, and high-frequency definite integral values.",
       "count": 22

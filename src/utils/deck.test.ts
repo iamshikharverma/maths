@@ -15,11 +15,20 @@ import {
 
 test('all 5 decks enforce structural requirements (<= 6 subdecks, no FrontSide, unique IDs)', () => {
   assert.equal(ALL_DECKS.length, 5);
-  assert.equal(TOTAL_CARDS_ALL_DECKS, 409);
+  assert.equal(TOTAL_CARDS_ALL_DECKS, 404);
+
+  assert.deepEqual(
+    ALL_DECKS.map((d) => d.title),
+    ['Differential Equations', 'Differentiation', 'Integration', 'Limits & Derivatives', 'Vector Algebra'],
+  );
+  assert.deepEqual(
+    ALL_DECKS.map((d) => d.data.parentDeck),
+    ['Differential Equations', 'Differentiation', 'Integration', 'Limits & Derivatives', 'Vector Algebra'],
+  );
 
   const expectedCounts: Record<string, { cards: number; subdecks: number }> = {
     'diffeq-ch9': { cards: 70, subdecks: 4 },
-    'differentiability-ch5': { cards: 62, subdecks: 3 },
+    'differentiability-ch5': { cards: 57, subdecks: 3 },
     'integrals-ch7': { cards: 122, subdecks: 6 },
     'limits-derivatives-ch12': { cards: 96, subdecks: 6 },
     'vector-algebra-ch10': { cards: 59, subdecks: 6 },
@@ -47,10 +56,12 @@ test('all 5 decks enforce structural requirements (<= 6 subdecks, no FrontSide, 
   }
 });
 
-test('explicit user exclusions hold for Differentiability, Integrals, and Differential Equations decks', () => {
+test('explicit user exclusions hold for Differentiation, Integration, and Differential Equations decks', () => {
   const diffDeck = ALL_DECKS.find((d) => d.id === 'differentiability-ch5')!.data;
+  const removedImplicitIds = new Set(['diff-027', 'diff-028', 'diff-029', 'diff-030', 'diff-031']);
   const diffForbidden = ['continuity', 'continuous', 'discontinu', 'second order', 'second-order', 'd^2y', "y''", 'y_2', "f''"];
   for (const card of diffDeck.cards) {
+    assert.ok(!removedImplicitIds.has(card.id), `Removed implicit differentiation card still present: ${card.id}`);
     const text = [
       card.subdeck, card.title, card.hint, card.question, card.formula, card.answer,
       ...card.steps.flatMap((s) => [s.reason, s.equation]),
@@ -106,7 +117,7 @@ test('every card has exactly one syllabus priority tag matching expected totals'
   }
   assert.deepEqual(totals, {
     'in-syllabus': 313,
-    'exam-extra': 79,
+    'exam-extra': 74,
     'optional-ncert': 17,
   });
 });
@@ -118,7 +129,7 @@ test('cross-chapter prerequisite and method-selection cards are preserved across
   assert.equal(methodCount, 14, `expected 14 method-selection cards, got ${methodCount}`);
 });
 
-test('every LaTeX expression and recall prompt across all 409 cards parses cleanly in KaTeX', () => {
+test('every LaTeX expression and recall prompt across all 404 cards parses cleanly in KaTeX', () => {
   let count = 0;
   const failures: string[] = [];
 

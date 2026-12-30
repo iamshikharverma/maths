@@ -336,7 +336,7 @@ IMPORTED_DIFF_CARDS = [
     # ------------------------------------------------------------------
     {
         "id": "diff-imp-001",
-        "subdeck": "1. Chain Rule & Implicit",
+        "subdeck": "1. Chain Rule",
         "title": r"Chain rule peel-off mnemonic",
         "lhs": r"\text{Differentiate } [\text{trig}(g(x))]^n:\ \text{layer order?}",
         "hint": r"Peel from the outermost shell inward like an onion.",
@@ -543,7 +543,7 @@ IMPORTED_DIFF_CARDS = [
     },
     {
         "id": "diff-imp-013",
-        "subdeck": "1. Chain Rule & Implicit",
+        "subdeck": "1. Chain Rule",
         "title": r"Product + chain rule: \(\cos(x^3)\sin^2(x^5)\)",
         "lhs": r"\frac{d}{dx}\left[\cos(x^3)\sin^2(x^5)\right]",
         "hint": r"Use the product rule first, then apply power-function-angle to \(\sin^2(x^5)\).",
@@ -577,7 +577,7 @@ IMPORTED_DIFF_CARDS = [
     },
     {
         "id": "diff-imp-015",
-        "subdeck": "1. Chain Rule & Implicit",
+        "subdeck": "1. Chain Rule",
         "title": r"Quotient + chain rule: \(\frac{\sin(ax+b)}{\cos(cx+d)}\)",
         "lhs": r"\frac{d}{dx}\left[\frac{\sin(ax+b)}{\cos(cx+d)}\right]",
         "hint": r"Apply the quotient rule and track the inner coefficients \(a\) and \(c\).",
@@ -594,7 +594,7 @@ IMPORTED_DIFF_CARDS = [
     },
     {
         "id": "diff-imp-016",
-        "subdeck": "1. Chain Rule & Implicit",
+        "subdeck": "1. Chain Rule",
         "title": r"Composite radicals: \(\sqrt{3x+2} + (2x^2+4)^{-1/2}\)",
         "lhs": r"\frac{d}{dx}\left[\sqrt{3x+2} + \frac{1}{\sqrt{2x^2+4}}\right]",
         "hint": r"Rewrite the second term with a negative fractional exponent \(-1/2\).",
@@ -645,7 +645,7 @@ IMPORTED_DIFF_CARDS = [
     },
     {
         "id": "diff-imp-019",
-        "subdeck": "1. Chain Rule & Implicit",
+        "subdeck": "1. Chain Rule",
         "title": r"3-layer trig chain rule: \(\sin(\cos(x^2))\)",
         "lhs": r"\frac{d}{dx}\left[\sin(\cos(x^2))\right]",
         "hint": r"Track signs carefully: \((\sin)' = +\cos\) and \((\cos)' = -\sin\).",

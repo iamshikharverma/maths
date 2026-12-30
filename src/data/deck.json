@@ -1,34 +1,34 @@
 {
-  "parentDeck": "Differential Equations (MDM-MAT-751-301 · Unit III)",
-  "modelName": "DiffEq Dark Formula Card",
+  "parentDeck": "Differential Equations",
+  "modelName": "Differential Equations Dark Formula Card",
   "downloadPath": "/differential-equations-anki.apkg",
   "sourcePdf": "/assets/aistudio/differential-equations-complete-study-material_4ffa8e63.pdf",
   "totalCards": 70,
   "subdecks": [
     {
       "name": "1. Order, Degree & Solutions",
-      "fullName": "Differential Equations (MDM-MAT-751-301 · Unit III)::1. Order, Degree & Solutions",
+      "fullName": "Differential Equations::1. Order, Degree & Solutions",
       "accent": "#38BDF8",
       "description": "Derivative notation, order, degree rules, arbitrary constants, and solution verification.",
       "count": 11
     },
     {
       "name": "2. Variables Separable",
-      "fullName": "Differential Equations (MDM-MAT-751-301 · Unit III)::2. Variables Separable",
+      "fullName": "Differential Equations::2. Variables Separable",
       "accent": "#34D399",
       "description": "Separable form, antiderivative theorem, exp/log laws, half-angle identity, and Exam Paper Q7 & Q19.",
       "count": 19
     },
     {
       "name": "3. Homogeneous Equations",
-      "fullName": "Differential Equations (MDM-MAT-751-301 · Unit III)::3. Homogeneous Equations",
+      "fullName": "Differential Equations::3. Homogeneous Equations",
       "accent": "#C084FC",
       "description": "Homogeneity tests, degree-zero condition, \\(y=vx\\) and \\(x=vy\\), and Exam Paper Q20 & Q22.",
       "count": 16
     },
     {
       "name": "4. Linear Equations & I.F.",
-      "fullName": "Differential Equations (MDM-MAT-751-301 · Unit III)::4. Linear Equations & I.F.",
+      "fullName": "Differential Equations::4. Linear Equations & I.F.",
       "accent": "#FB7185",
       "description": "Standard linear forms in \\(y\\) and \\(x\\), exact differentials, core I.F.s, \\(\\int te^{\\pm t}\\,dt\\), and Exam Paper Q8 & Q21.",
       "count": 24
