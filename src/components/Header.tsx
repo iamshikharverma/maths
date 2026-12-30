@@ -46,6 +46,12 @@ export function Header({ downloadPath, downloadFilename, accentColor }: HeaderPr
           >
             Import
           </a>
+          <a
+            href="#compare"
+            className="hover:text-white transition-colors whitespace-nowrap shrink-0"
+          >
+            Compare
+          </a>
         </nav>
 
         <a

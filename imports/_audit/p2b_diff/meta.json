@@ -1,0 +1,278 @@
+[
+  {
+    "idx": 1,
+    "nid": 1798586192834,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "3 hidden regions"
+    ],
+    "savedImages": [
+      "01_rm_media_39.jpg"
+    ]
+  },
+  {
+    "idx": 2,
+    "nid": 1798586192876,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "02_rm_media_70.jpg"
+    ]
+  },
+  {
+    "idx": 3,
+    "nid": 1798586192914,
+    "model": "Ratta Maro Basic",
+    "tags": "",
+    "textFields": [],
+    "savedImages": [
+      "03_rm_media_106.webp",
+      "03_rm_media_107.webp",
+      "03_rm_media_108.webp",
+      "03_rm_media_109.webp"
+    ]
+  },
+  {
+    "idx": 4,
+    "nid": 1798586192960,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "04_rm_media_132.jpg"
+    ]
+  },
+  {
+    "idx": 5,
+    "nid": 1798586193086,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "05_rm_media_212.webp"
+    ]
+  },
+  {
+    "idx": 6,
+    "nid": 1798586193130,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "3 hidden regions"
+    ],
+    "savedImages": [
+      "06_rm_media_238.jpg"
+    ]
+  },
+  {
+    "idx": 7,
+    "nid": 1798586193182,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "07_rm_media_273.jpg"
+    ]
+  },
+  {
+    "idx": 8,
+    "nid": 1798586193202,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "08_rm_media_281.webp"
+    ]
+  },
+  {
+    "idx": 9,
+    "nid": 1798586193228,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "Hidden region"
+    ],
+    "savedImages": [
+      "09_rm_media_295.jpg"
+    ]
+  },
+  {
+    "idx": 10,
+    "nid": 1798586193264,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "10_rm_media_320.webp"
+    ]
+  },
+  {
+    "idx": 11,
+    "nid": 1798586193272,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "Hidden region"
+    ],
+    "savedImages": [
+      "11_rm_media_323.webp"
+    ]
+  },
+  {
+    "idx": 12,
+    "nid": 1798586193290,
+    "model": "Ratta Maro Basic",
+    "tags": "",
+    "textFields": [],
+    "savedImages": [
+      "12_rm_media_329.webp",
+      "12_rm_media_330.webp",
+      "12_rm_media_331.webp",
+      "12_rm_media_332.webp",
+      "12_rm_media_333.webp",
+      "12_rm_media_334.webp",
+      "12_rm_media_335.webp"
+    ]
+  },
+  {
+    "idx": 13,
+    "nid": 1798586193320,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "2 hidden regions"
+    ],
+    "savedImages": [
+      "13_rm_media_349.jpg"
+    ]
+  },
+  {
+    "idx": 14,
+    "nid": 1798586193338,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "5 hidden regions"
+    ],
+    "savedImages": [
+      "14_rm_media_356.webp"
+    ]
+  },
+  {
+    "idx": 15,
+    "nid": 1798586193370,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "6 hidden regions"
+    ],
+    "savedImages": [
+      "15_rm_media_386.jpg"
+    ]
+  },
+  {
+    "idx": 16,
+    "nid": 1798586193422,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "3 hidden regions"
+    ],
+    "savedImages": [
+      "16_rm_media_415.webp"
+    ]
+  },
+  {
+    "idx": 17,
+    "nid": 1798586193450,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "6 hidden regions"
+    ],
+    "savedImages": [
+      "17_rm_media_423.jpg"
+    ]
+  },
+  {
+    "idx": 18,
+    "nid": 1798586193470,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "Hidden region"
+    ],
+    "savedImages": [
+      "18_rm_media_434.jpg"
+    ]
+  },
+  {
+    "idx": 19,
+    "nid": 1798586193536,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "3 hidden regions"
+    ],
+    "savedImages": [
+      "19_rm_media_481.jpg"
+    ]
+  },
+  {
+    "idx": 20,
+    "nid": 1798586193538,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "Hidden region"
+    ],
+    "savedImages": [
+      "20_rm_media_482.webp"
+    ]
+  },
+  {
+    "idx": 21,
+    "nid": 1798586193584,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region",
+      "3 hidden regions"
+    ],
+    "savedImages": [
+      "21_rm_media_507.jpg"
+    ]
+  }
+]

@@ -1,0 +1,71 @@
+1. [int-001] (1. Standard Integrals & Properties) Derivative of an indefinite integral => \frac{d}{dx}\int f(x)\,dx = f(x)
+2. [int-002] (1. Standard Integrals & Properties) Integral of a derivative => \int f'(x)\,dx = f(x) + C
+3. [int-003] (1. Standard Integrals & Properties) Sum and difference rule for integrals => \int \bigl[f(x) \pm g(x)\bigr]\,dx = \int f(x)\,dx \pm \int g(x)\,dx
+4. [int-005] (1. Standard Integrals & Properties) Power rule for integration => \int x^n\,dx = \frac{x^{n+1}}{n+1} + C \quad (n \ne -1)
+5. [int-006] (1. Standard Integrals & Properties) Integral of \(\frac{1}{x}\) => \int \frac{1}{x}\,dx = \log|x| + C
+6. [int-007] (1. Standard Integrals & Properties) Integral of \(e^x\) => \int e^x\,dx = e^x + C
+7. [int-008] (1. Standard Integrals & Properties) Integral of \(a^x\) => \int a^x\,dx = \frac{a^x}{\log a} + C
+8. [int-009] (1. Standard Integrals & Properties) Integral of \(\sin x\) => \int \sin x\,dx = -\cos x + C
+9. [int-010] (1. Standard Integrals & Properties) Integral of \(\cos x\) => \int \cos x\,dx = \sin x + C
+10. [int-011] (1. Standard Integrals & Properties) Integral of \(\sec^2 x\) => \int \sec^2 x\,dx = \tan x + C
+11. [int-012] (1. Standard Integrals & Properties) Integral of \(\csc^2 x\) => \int \csc^2 x\,dx = -\cot x + C
+12. [int-013] (1. Standard Integrals & Properties) Integral of \(\sec x \tan x\) => \int \sec x \tan x\,dx = \sec x + C
+13. [int-014] (1. Standard Integrals & Properties) Integral of \(\csc x \cot x\) => \int \csc x \cot x\,dx = -\csc x + C
+14. [int-015] (1. Standard Integrals & Properties) Integral yielding \(\sin^{-1} x\) => \int \frac{dx}{\sqrt{1 - x^2}} = \sin^{-1} x + C
+15. [int-016] (1. Standard Integrals & Properties) Integral yielding \(\tan^{-1} x\) => \int \frac{dx}{1 + x^2} = \tan^{-1} x + C
+16. [int-017] (1. Standard Integrals & Properties) Integral yielding \(\sec^{-1} x\) => \int \frac{dx}{x\sqrt{x^2 - 1}} = \sec^{-1} x + C
+17. [int-018] (2. Substitution & Trig Integrals) Substitution rule (change of variable) => \int f\bigl(g(x)\bigr) g'(x)\,dx = \int f(t)\,dt
+18. [int-019] (2. Substitution & Trig Integrals) Logarithmic form \(\int \frac{f'(x)}{f(x)}\,dx\) => \int \frac{f'(x)}{f(x)}\,dx = \log|f(x)| + C
+19. [int-020] (2. Substitution & Trig Integrals) Power substitution \(\int [f(x)]^n f'(x)\,dx\) => \int [f(x)]^n f'(x)\,dx = \frac{[f(x)]^{n+1}}{n+1} + C \quad (n \ne -1)
+20. [int-021] (2. Substitution & Trig Integrals) Linear argument scaling \(\int f(ax + b)\,dx\) => \int f(ax + b)\,dx = \frac{1}{a} F(ax + b) + C
+21. [int-022] (2. Substitution & Trig Integrals) Integral of \(\tan x\) => \int \tan x\,dx = \log|\sec x| + C
+22. [int-023] (2. Substitution & Trig Integrals) Integral of \(\cot x\) => \int \cot x\,dx = \log|\sin x| + C
+23. [int-024] (2. Substitution & Trig Integrals) Integral of \(\sec x\) => \int \sec x\,dx = \log|\sec x + \tan x| + C
+24. [int-025] (2. Substitution & Trig Integrals) Integral of \(\csc x\) => \int \csc x\,dx = \log|\csc x - \cot x| + C
+25. [int-026] (2. Substitution & Trig Integrals) Power-reduction identity for \(\sin^2 x\) => \sin^2 x = \frac{1 - \cos 2x}{2}
+26. [int-027] (2. Substitution & Trig Integrals) Power-reduction identity for \(\cos^2 x\) => \cos^2 x = \frac{1 + \cos 2x}{2}
+27. [int-028] (2. Substitution & Trig Integrals) Tangent-squared identity => \tan^2 x = \sec^2 x - 1
+28. [int-029] (2. Substitution & Trig Integrals) Triple-angle identity for \(\sin^3 x\) => \sin^3 x = \frac{3\sin x - \sin 3x}{4}
+29. [int-030] (2. Substitution & Trig Integrals) Triple-angle identity for \(\cos^3 x\) => \cos^3 x = \frac{3\cos x + \cos 3x}{4}
+30. [int-031] (2. Substitution & Trig Integrals) Product-to-sum identity \(2\sin A\cos B\) => 2\sin A \cos B = \sin(A + B) + \sin(A - B)
+31. [int-032] (2. Substitution & Trig Integrals) Product-to-sum identity \(2\cos A\cos B\) => 2\cos A \cos B = \cos(A + B) + \cos(A - B)
+32. [int-033] (2. Substitution & Trig Integrals) Product-to-sum identity \(2\sin A\sin B\) => 2\sin A \sin B = \cos(A - B) - \cos(A + B)
+33. [int-034] (2. Substitution & Trig Integrals) Harmonic combination \(\sin x + \cos x\) => \sin x + \cos x = \sqrt{2}\sin\!\left(x + \frac{\pi}{4}\right)
+34. [int-035] (2. Substitution & Trig Integrals) Substitute \(t = \sin x - \cos x\) => 1 - (\sin x - \cos x)^2 = \sin 2x
+35. [int-036] (3. Special Quadratic Integrals) Special integral \(\int \frac{dx}{x^2 - a^2}\) => \int \frac{dx}{x^2 - a^2} = \frac{1}{2a}\log\left|\frac{x - a}{x + a}\right| + C
+36. [int-037] (3. Special Quadratic Integrals) Special integral \(\int \frac{dx}{a^2 - x^2}\) => \int \frac{dx}{a^2 - x^2} = \frac{1}{2a}\log\left|\frac{a + x}{a - x}\right| + C
+37. [int-038] (3. Special Quadratic Integrals) Special integral \(\int \frac{dx}{x^2 + a^2}\) => \int \frac{dx}{x^2 + a^2} = \frac{1}{a}\tan^{-1}\!\left(\frac{x}{a}\right) + C
+38. [int-040] (3. Special Quadratic Integrals) Special integral \(\int \frac{dx}{\sqrt{a^2 - x^2}}\) => \int \frac{dx}{\sqrt{a^2 - x^2}} = \sin^{-1}\!\left(\frac{x}{a}\right) + C
+39. [int-044] (4. Integration by Parts & Roots) Integration by parts (ILATE) => \int u\,v\,dx = u\int v\,dx - \int \left[\frac{du}{dx}\int v\,dx\right]dx
+40. [int-045] (4. Integration by Parts & Roots) Exponential cancellation form \(e^x[f + f']\) => \int e^x\bigl[f(x) + f'(x)\bigr]\,dx = e^x f(x) + C
+41. [int-049] (4. Integration by Parts & Roots) Standard integral \(\int xe^x\,dx\) => \int x e^x\,dx = e^x(x - 1) + C
+42. [int-050] (4. Integration by Parts & Roots) Standard integral \(\int \log x\,dx\) => \int \log x\,dx = x\log x - x + C
+43. [int-051] (4. Integration by Parts & Roots) Cyclic integral \(\int e^{ax}\sin bx\,dx\) => \int e^{ax}\sin bx\,dx = \frac{e^{ax}}{a^2 + b^2}(a\sin bx - b\cos bx) + C
+44. [int-052] (4. Integration by Parts & Roots) Cyclic integral \(\int e^{ax}\cos bx\,dx\) => \int e^{ax}\cos bx\,dx = \frac{e^{ax}}{a^2 + b^2}(a\cos bx + b\sin bx) + C
+45. [int-053] (4. Integration by Parts & Roots) Integral of \(\sin^{-1} x\) => \int \sin^{-1} x\,dx = x\sin^{-1} x + \sqrt{1 - x^2} + C
+46. [int-054] (4. Integration by Parts & Roots) Integral of \(\tan^{-1} x\) => \int \tan^{-1} x\,dx = x\tan^{-1} x - \frac{1}{2}\log(1 + x^2) + C
+47. [int-055] (5. Definite Integrals & FTC) First Fundamental Theorem of Calculus => \frac{d}{dx}\int_a^x f(t)\,dt = f(x)
+48. [int-056] (5. Definite Integrals & FTC) Second Fundamental Theorem of Calculus => \int_a^b f(x)\,dx = F(b) - F(a)
+49. [int-057] (5. Definite Integrals & FTC) Change of limits under substitution => \int_a^b f\bigl(g(x)\bigr) g'(x)\,dx = \int_{g(a)}^{g(b)} f(t)\,dt
+50. [int-060] (6. Properties P0–P6 & Key Values) Property P1 (swapping limits) => \int_a^b f(x)\,dx = -\int_b^a f(x)\,dx
+51. [int-062] (6. Properties P0–P6 & Key Values) Property P2 (splitting an interval) => \int_a^b f(x)\,dx = \int_a^c f(x)\,dx + \int_c^b f(x)\,dx
+52. [int-063] (6. Properties P0–P6 & Key Values) Property P3 (general King's rule) => \int_a^b f(x)\,dx = \int_a^b f(a + b - x)\,dx
+53. [int-064] (6. Properties P0–P6 & Key Values) Property P4 (King's rule on \([0, a]\)) => \int_0^a f(x)\,dx = \int_0^a f(a - x)\,dx
+54. [int-065] (6. Properties P0–P6 & Key Values) Property P5 (splitting \([0, 2a]\)) => \int_0^{2a} f(x)\,dx = \int_0^a f(x)\,dx + \int_0^a f(2a - x)\,dx
+55. [int-066] (6. Properties P0–P6 & Key Values) Property P5 consequence (symmetric/antisymmetric) => \int_0^{2a} f(x)\,dx = \begin{cases} 2\int_0^a f(x)\,dx, & f(2a-x) = f(x) \\ 0, & f(2a-x) = -f(x) \end{cases}
+56. [int-067] (6. Properties P0–P6 & Key Values) Property P6 (even and odd functions) => \int_{-a}^a f(x)\,dx = \begin{cases} 2\int_0^a f(x)\,dx, & f \text{ even} \\ 0, & f \text{ odd} \end{cases}
+57. [int-069] (6. Properties P0–P6 & Key Values) Classic integral \(\int_0^{\pi/2} \log\sin x\,dx\) => \int_0^{\pi/2} \log\sin x\,dx = -\frac{\pi}{2}\log 2
+58. [int-070] (6. Properties P0–P6 & Key Values) Classic integral \(\int_0^{\pi/2} \log\tan x\,dx\) => \int_0^{\pi/2} \log\tan x\,dx = 0
+59. [int-071] (6. Properties P0–P6 & Key Values) Symmetry value \(\int_0^{\pi/2} \frac{\sin^n x}{\sin^n x + \cos^n x}\,dx\) => \int_0^{\pi/2} \frac{\sin^n x}{\sin^n x + \cos^n x}\,dx = \frac{\pi}{4}
+60. [int-072] (6. Properties P0–P6 & Key Values) Classic value \(\int_0^\pi \frac{x\sin x}{1 + \cos^2 x}\,dx\) => \int_0^\pi \frac{x\sin x}{1 + \cos^2 x}\,dx = \frac{\pi^2}{4}
+61. [int-074] (1. Standard Integrals & Properties) Exponential-Logarithm Simplification \(e^{n\log_e x}\) => e^{n\log_e x} = x^n \quad (x > 0)
+62. [int-075] (4. Integration by Parts & Roots) Proof of \(\int e^x[f(x) + f'(x)]\,dx\) => \int e^x\bigl[f(x) + f'(x)\bigr]\,dx = e^x f(x) + C
+63. [int-076] (2. Substitution & Trig Integrals) Half-Angle Square Identity for \(1 + \sin x\) => 1 + \sin x = \left(\sin\frac{x}{2} + \cos\frac{x}{2}\right)^2
+64. [int-077] (2. Substitution & Trig Integrals) Radical Rational Substitution via \(x = t^4\) => dx = 4t^3\,dt, \quad x^{1/2} = t^2, \quad x^{1/4} = t
+65. [int-078] (4. Integration by Parts & Roots) Cyclic Integral \(\int e^{2x}\sin 2x\,dx\) => \int e^{2x}\sin 2x\,dx = \frac{e^{2x}}{4}(\sin 2x - \cos 2x) + C
+66. [int-079] (5. Definite Integrals & FTC) Trigonometric Substitution \(x^2 = \cos 2\theta\) => \sqrt{\frac{1 - \cos 2\theta}{1 + \cos 2\theta}} = \tan\theta \quad \left(0 \le \theta \le \frac{\pi}{4}\right)
+67. [int-080] (6. Properties P0–P6 & Key Values) King's Rule (P4) with Fractional Powers of \(\sin x\) and \(\cos x\) => \int_0^{\pi/2} \frac{\sqrt{\sin x}}{\sqrt{\sin x} + \sqrt{\cos x}}\,dx = \frac{\pi}{4}
+68. [int-081] (2. Substitution & Trig Integrals) Polynomial Division Rule for Improper Fractions => \frac{P(x)}{Q(x)} = q(x) + \frac{r(x)}{Q(x)}, \quad \deg r < \deg Q
+69. [int-082] (2. Substitution & Trig Integrals) Principal Root Sign for \(\sqrt{1 + \sin x}\) => \sqrt{1 + \sin x} = \left|\sin\frac{x}{2} + \cos\frac{x}{2}\right|
+70. [int-083] (2. Substitution & Trig Integrals) Method-Selection Map for Indefinite Integrals => f(g)g'\!\to\!\text{subst.},\quad e^x[f+f']\!\to\!e^x f,\quad u\cdot v\!\to\!\text{ILATE},\quad \frac{px+q}{ax^2+bx+c}\!\to\!A(\text{den}')+B
+71. [int-084] (6. Properties P0–P6 & Key Values) Choosing P2 vs. P4 vs. P6 for Definite Integrals => |x - c|\!\to\!\text{P2 (split at } c),\quad [0,a]\text{ symmetry}\!\to\!\text{P4},\quad [-a,a]\!\to\!\text{P6 (even/odd)}

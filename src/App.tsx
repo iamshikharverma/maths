@@ -12,6 +12,7 @@ import { ALL_DECKS, TOTAL_CARDS_ALL_DECKS } from './data/decks';
 import { Header } from './components/Header';
 import { AnkiCardPreview } from './components/AnkiCardPreview';
 import { BrowseTable } from './components/BrowseTable';
+import { ApkgInspector } from './components/ApkgInspector';
 import { MathText } from './components/MathText';
 import {
   computeProgressStats,
@@ -187,6 +188,18 @@ export default function App() {
     setShowRaw(false);
     document.getElementById('study')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
+
+  const handleOpenCardFromCompare = useCallback((deckId: string, cardId: string) => {
+    setActiveDeckId(deckId);
+    setSelectedSubdeck('all');
+    setSelectedPriority('all');
+    setQuery('');
+    setOnlyUnmastered(false);
+    setActiveCardId(cardId);
+    setSide('front');
+    setShowRaw(false);
+    document.getElementById('study')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, []);
 
   const handlePickSubdeck = (subName: string) => {
     setSelectedSubdeck(subName);
@@ -741,6 +754,12 @@ export default function App() {
             </div>
           </div>
         </section>
+
+        {/* Local .apkg / .txt / .json deck upload & comparison */}
+        <ApkgInspector
+          activeEntry={activeEntry}
+          onOpenCard={handleOpenCardFromCompare}
+        />
       </main>
 
       <footer className="border-t border-[#1c2640] py-6">

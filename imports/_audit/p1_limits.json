@@ -1,0 +1,772 @@
+[
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306177,
+    "tags": "",
+    "front": "Topic | When a limit exists | Recall the formula | \\[\\lim_{x\\to a}f(x)\\text{ exists}\\iff{?}\\]Compare the two sides. | Question · PDF Solved Ex 23 | \\(f(x)=x^2\\) for \\(x\\le 1\\), \\(f(x)=2x-1\\) for \\(x\\gt 1\\). Does \\(\\lim_{x\\to1}f(x)\\) exist?",
+    "back": "Complete formula | \\[\\lim_{x\\to a}f(x)\\text{ exists}\\iff \\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)\\] | Question · PDF Solved Ex 23 | \\(f(x)=x^2\\) for \\(x\\le 1\\), \\(f(x)=2x-1\\) for \\(x\\gt 1\\). Does \\(\\lim_{x\\to1}f(x)\\) exist? | Worked solution | Use the left rule for x below 1 | \\[\\lim_{x\\to1^-}f(x)=\\lim_{x\\to1^-}x^2\\] | Substitute x = 1 | \\[\\lim_{x\\to1^-}x^2=1\\] | Use the right rule for x above 1 | \\[\\lim_{x\\to1^+}f(x)=\\lim_{x\\to1^+}(2x-1)\\] | Substitute x = 1 | \\[\\lim_{x\\to1^+}(2x-1)=1\\] | Compare both sides | \\[\\lim_{x\\to1^-}f(x)=1=\\lim_{x\\to1^+}f(x)\\] | Final answer | \\[\\text{The limit exists and equals }1\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306179,
+    "tags": "",
+    "front": "Topic | Approaching from below | Recall the formula | \\[\\text{LHL at }a={?}\\]Write it in limit notation. | Question · PDF Solved Ex 4 | Find the left hand limit of \\([x]\\) at \\(x=2\\), where \\([x]\\) is the greatest integer \\(\\le x\\).",
+    "back": "Complete formula | \\[\\text{LHL at }a=\\lim_{x\\to a^-}f(x)=\\lim_{h\\to0^+}f(a-h)\\] | Question · PDF Solved Ex 4 | Find the left hand limit of \\([x]\\) at \\(x=2\\), where \\([x]\\) is the greatest integer \\(\\le x\\). | Worked solution | Write x just below 2 | \\[x=2-h,\\quad h\\to0^+\\] | Rewrite the limit | \\[\\lim_{x\\to2^-}[x]=\\lim_{h\\to0^+}[2-h]\\] | For 0 < h < 1 the value lies between 1 and 2 | \\[[2-h]=1\\] | Take the limit of the constant | \\[\\lim_{h\\to0^+}1=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306181,
+    "tags": "",
+    "front": "Topic | Approaching from above | Recall the formula | \\[\\text{RHL at }a={?}\\]Write it in limit notation. | Question · PDF Solved Ex 4 | Find the right hand limit of \\([x]\\) at \\(x=2\\).",
+    "back": "Complete formula | \\[\\text{RHL at }a=\\lim_{x\\to a^+}f(x)=\\lim_{h\\to0^+}f(a+h)\\] | Question · PDF Solved Ex 4 | Find the right hand limit of \\([x]\\) at \\(x=2\\). | Worked solution | Write x just above 2 | \\[x=2+h,\\quad h\\to0^+\\] | Rewrite the limit | \\[\\lim_{x\\to2^+}[x]=\\lim_{h\\to0^+}[2+h]\\] | For 0 < h < 1 the value lies between 2 and 3 | \\[[2+h]=2\\] | Take the limit of the constant | \\[\\lim_{h\\to0^+}2=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306183,
+    "tags": "",
+    "front": "Topic | Greatest integer at an integer | Recall the formula | \\[\\lim_{x\\to n^-}[x]\\ \\text{and}\\ \\lim_{x\\to n^+}[x]={?}\\]\\(n\\) is an integer. Give both. | Question · PDF A-R 35 | Does \\(\\lim_{x\\to1}[x]\\) exist?",
+    "back": "Complete formula | \\[\\lim_{x\\to n^-}[x]=n-1,\\qquad \\lim_{x\\to n^+}[x]=n\\] | Question · PDF A-R 35 | Does \\(\\lim_{x\\to1}[x]\\) exist? | Worked solution | Just left of 1 the integer part is 0 | \\[\\lim_{x\\to1^-}[x]=0\\] | Just right of 1 the integer part is 1 | \\[\\lim_{x\\to1^+}[x]=1\\] | Compare the sides | \\[0\\ne1\\] | Final answer | \\[\\text{The limit does not exist}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306185,
+    "tags": "",
+    "front": "Topic | Greatest integer between integers | Recall the formula | \\[\\lim_{x\\to a}[x]={?}\\]\\(a\\) is not an integer. | Question · PDF Solved Ex 4 | Evaluate \\(\\lim_{x\\to2.5}[x]\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}[x]=[a]\\quad(a\\notin\\mathbb{Z})\\] | Question · PDF Solved Ex 4 | Evaluate \\(\\lim_{x\\to2.5}[x]\\). | Worked solution | Near 2.5 the value of x stays between 2 and 3 | \\[2\\lt x\\lt 3\\] | So the integer part is constant | \\[[x]=2\\] | Take the limit of the constant | \\[\\lim_{x\\to2.5}2=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306187,
+    "tags": "",
+    "front": "Topic | Modulus function | Recall the formula | \\[ | x | ={?}\\]Give it piece by piece. | Question · NCERT Ex 12.1 Q27 | Evaluate \\(\\lim_{x\\to5}( | x | -5)\\).",
+    "back": "Complete formula | \\[ | x | =\\begin{cases}x,&x\\ge0\\\\-x,&x\\lt 0\\end{cases}\\] | Question · NCERT Ex 12.1 Q27 | Evaluate \\(\\lim_{x\\to5}( | x | -5)\\). | Worked solution | x is positive near 5 | \\[ | x | =x\\] | Replace the modulus | \\[\\lim_{x\\to5}( | x | -5)=\\lim_{x\\to5}(x-5)\\] | Substitute x = 5 | \\[\\lim_{x\\to5}(x-5)=5-5\\] | Subtract | \\[5-5=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306189,
+    "tags": "",
+    "front": "Topic | Signed ratio at the break point | Recall the formula | \\[\\lim_{x\\to a^-}\\frac{ | x-a | }{x-a},\\ \\lim_{x\\to a^+}\\frac{ | x-a | }{x-a}={?}\\]Give left, then right. | Question · PDF Solved Ex 24 | Show whether \\(\\lim_{x\\to3}\\dfrac{ | x-3 | }{x-3}\\) exists.",
+    "back": "Complete formula | \\[\\lim_{x\\to a^-}\\frac{ | x-a | }{x-a}=-1,\\qquad\\lim_{x\\to a^+}\\frac{ | x-a | }{x-a}=1\\] | Question · PDF Solved Ex 24 | Show whether \\(\\lim_{x\\to3}\\dfrac{ | x-3 | }{x-3}\\) exists. | Worked solution | For x below 3, open the modulus | \\[ | x-3 | =-(x-3)\\] | Cancel to get the left limit | \\[\\lim_{x\\to3^-}\\frac{-(x-3)}{x-3}=-1\\] | For x above 3, open the modulus | \\[ | x-3 | =x-3\\] | Cancel to get the right limit | \\[\\lim_{x\\to3^+}\\frac{x-3}{x-3}=1\\] | Compare the sides | \\[-1\\ne1\\] | Final answer | \\[\\text{The limit does not exist}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306191,
+    "tags": "",
+    "front": "Topic | Limit matching the function value | Recall the formula | \\[\\lim_{x\\to a}f(x)=f(a)\\iff{?}\\]Include both one-sided limits. | Question · NCERT Ex 12.1 Q28 | \\(f(x)=a+bx\\) for \\(x\\lt 1\\), \\(f(1)=4\\), \\(f(x)=b-ax\\) for \\(x\\gt 1\\). If \\(\\lim_{x\\to1}f(x)=f(1)\\), find \\(a,b\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}f(x)=f(a)\\iff \\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)\\] | Question · NCERT Ex 12.1 Q28 | \\(f(x)=a+bx\\) for \\(x\\lt 1\\), \\(f(1)=4\\), \\(f(x)=b-ax\\) for \\(x\\gt 1\\). If \\(\\lim_{x\\to1}f(x)=f(1)\\), find \\(a,b\\). | Worked solution | Left limit | \\[\\lim_{x\\to1^-}(a+bx)=a+b\\] | Right limit | \\[\\lim_{x\\to1^+}(b-ax)=b-a\\] | Left limit equals f(1) | \\[a+b=4\\] | Right limit equals f(1) | \\[b-a=4\\] | Add the two equations | \\[(a+b)+(b-a)=4+4\\] | Simplify | \\[2b=8\\] | Divide by 2 | \\[b=4\\] | Put b into a + b = 4 | \\[a+4=4\\] | Subtract 4 | \\[a=0\\] | Final answer | \\[a=0,\\ b=4\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306193,
+    "tags": "",
+    "front": "Topic | Sum and difference of limits | Recall the formula | \\[\\lim_{x\\to a}\\,[f(x)\\pm g(x)]={?}\\]Both individual limits exist. | Question · PDF Solved Ex 18 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin3x+5x}{2x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}[f(x)\\pm g(x)]=\\lim_{x\\to a}f(x)\\pm\\lim_{x\\to a}g(x)\\] | Question · PDF Solved Ex 18 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin3x+5x}{2x}\\). | Worked solution | Split the fraction | \\[\\frac{\\sin3x+5x}{2x}=\\frac{\\sin3x}{2x}+\\frac{5x}{2x}\\] | Make the angle appear below | \\[\\frac{\\sin3x}{2x}=\\frac32\\cdot\\frac{\\sin3x}{3x}\\] | Cancel x | \\[\\frac{5x}{2x}=\\frac52\\] | Apply the sum law | \\[\\lim_{x\\to0}\\left(\\frac32\\cdot\\frac{\\sin3x}{3x}+\\frac52\\right)=\\frac32\\lim_{x\\to0}\\frac{\\sin3x}{3x}+\\frac52\\] | Use the sine limit | \\[\\frac32(1)+\\frac52=4\\] | Final answer | \\[4\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306195,
+    "tags": "",
+    "front": "Topic | Product of limits | Recall the formula | \\[\\lim_{x\\to a}\\,[f(x)\\,g(x)]={?}\\]Both individual limits exist. | Question · PDF Solved Ex 17 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan x-\\sin x}{x^3}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}[f(x)g(x)]=\\lim_{x\\to a}f(x)\\cdot\\lim_{x\\to a}g(x)\\] | Question · PDF Solved Ex 17 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan x-\\sin x}{x^3}\\). | Worked solution | Write sine using tangent | \\[\\sin x=\\tan x\\cos x\\] | Take out tan x | \\[\\tan x-\\sin x=\\tan x(1-\\cos x)\\] | Split into two factors | \\[\\frac{\\tan x(1-\\cos x)}{x^3}=\\frac{\\tan x}{x}\\cdot\\frac{1-\\cos x}{x^2}\\] | Apply the product law | \\[\\lim_{x\\to0}\\frac{\\tan x}{x}\\cdot\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}\\] | Use both standard limits | \\[1\\cdot\\frac12=\\frac12\\] | Final answer | \\[\\frac{1}{2}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306197,
+    "tags": "",
+    "front": "Topic | Constant multiple of a limit | Recall the formula | \\[\\lim_{x\\to a}\\,[k\\,f(x)]={?}\\]\\(k\\) is a constant. | Question · PDF Solved Ex 19 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{3x}-1}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}[k f(x)]=k\\lim_{x\\to a}f(x)\\] | Question · PDF Solved Ex 19 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{3x}-1}{x}\\). | Worked solution | Multiply and divide by 3 | \\[\\frac{e^{3x}-1}{x}=3\\cdot\\frac{e^{3x}-1}{3x}\\] | Take the constant outside | \\[\\lim_{x\\to0}3\\cdot\\frac{e^{3x}-1}{3x}=3\\lim_{x\\to0}\\frac{e^{3x}-1}{3x}\\] | Let t = 3x, which tends to 0 | \\[3\\lim_{t\\to0}\\frac{e^{t}-1}{t}\\] | Use the exponential limit | \\[3\\cdot1=3\\] | Final answer | \\[3\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306199,
+    "tags": "",
+    "front": "Topic | Quotient of limits | Recall the formula | \\[\\lim_{x\\to a}\\frac{f(x)}{g(x)}={?}\\]State the condition on the bottom. | Question · PDF Section B14 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\cos x}{1+x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\frac{\\lim_{x\\to a}f(x)}{\\lim_{x\\to a}g(x)},\\qquad\\lim_{x\\to a}g(x)\\ne0\\] | Question · PDF Section B14 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\cos x}{1+x}\\). | Worked solution | Limit of the top | \\[\\lim_{x\\to0}\\cos x=1\\] | Limit of the bottom, which is not zero | \\[\\lim_{x\\to0}(1+x)=1\\] | Divide the limits | \\[\\frac{1}{1}=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306201,
+    "tags": "",
+    "front": "Topic | Limit of a polynomial | Recall the formula | \\[\\lim_{x\\to a}\\left(a_0+a_1x+\\cdots+a_nx^n\\right)={?}\\] | Question · PDF Solved Ex 5 | Evaluate \\(\\lim_{x\\to1}(x^3-x^2+1)\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}(a_0+a_1x+\\cdots+a_nx^n)=a_0+a_1a+\\cdots+a_na^n=f(a)\\] | Question · PDF Solved Ex 5 | Evaluate \\(\\lim_{x\\to1}(x^3-x^2+1)\\). | Worked solution | A polynomial allows direct substitution | \\[\\lim_{x\\to1}(x^3-x^2+1)=1^3-1^2+1\\] | Work out the powers | \\[1-1+1\\] | Add | \\[1-1+1=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306203,
+    "tags": "",
+    "front": "Topic | Rational function, safe denominator | Recall the formula | \\[\\lim_{x\\to a}\\frac{f(x)}{g(x)}={?}\\]\\(f,g\\) are polynomials and \\(g(a)\\ne0\\). | Question · NCERT Ex 12.1 Q5 | Evaluate \\(\\lim_{x\\to-1}\\dfrac{x^{10}+x^5+1}{x-1}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{f(x)}{g(x)}=\\frac{f(a)}{g(a)},\\qquad g(a)\\ne0\\] | Question · NCERT Ex 12.1 Q5 | Evaluate \\(\\lim_{x\\to-1}\\dfrac{x^{10}+x^5+1}{x-1}\\). | Worked solution | Check the bottom | \\[g(-1)=-1-1=-2\\ne0\\] | Evaluate the top | \\[f(-1)=(-1)^{10}+(-1)^5+1\\] | Work out the powers | \\[1-1+1=1\\] | Divide | \\[\\frac{1}{-2}=-\\frac12\\] | Final answer | \\[-\\frac{1}{2}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306205,
+    "tags": "",
+    "front": "Topic | Factor cancelling for zero over zero | Recall the formula | \\[\\lim_{x\\to a}\\frac{(x-a)\\,p(x)}{(x-a)\\,q(x)}={?}\\]\\(p,q\\) polynomials, \\(q(a)\\ne0\\). | Question · PDF Solved Ex 6 | Evaluate \\(\\lim_{x\\to2}\\dfrac{x^3-2x^2}{x^2-5x+6}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{(x-a)p(x)}{(x-a)q(x)}=\\frac{p(a)}{q(a)},\\qquad q(a)\\ne0\\] | Question · PDF Solved Ex 6 | Evaluate \\(\\lim_{x\\to2}\\dfrac{x^3-2x^2}{x^2-5x+6}\\). | Worked solution | Substitution gives the 0/0 form | \\[\\frac{8-8}{4-10+6}=\\frac00\\] | Factor the top | \\[x^3-2x^2=x^2(x-2)\\] | Factor the bottom | \\[x^2-5x+6=(x-2)(x-3)\\] | Cancel x - 2, since x is not 2 | \\[\\frac{x^2(x-2)}{(x-2)(x-3)}=\\frac{x^2}{x-3}\\] | Substitute x = 2 | \\[\\lim_{x\\to2}\\frac{x^2}{x-3}=\\frac{4}{-1}\\] | Divide | \\[\\frac{4}{-1}=-4\\] | Final answer | \\[-4\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306207,
+    "tags": "",
+    "front": "Topic | The power difference limit | Recall the formula | \\[\\lim_{x\\to a}\\frac{x^n-a^n}{x-a}={?}\\]\\(n\\) rational, \\(a\\gt 0\\). | Question · PDF Solved Ex 9 | Evaluate \\(\\lim_{x\\to2}\\dfrac{x^5-32}{x-2}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{x^n-a^n}{x-a}=n\\,a^{n-1}\\] | Question · PDF Solved Ex 9 | Evaluate \\(\\lim_{x\\to2}\\dfrac{x^5-32}{x-2}\\). | Worked solution | Write 32 as a power | \\[32=2^5\\] | Match the standard form | \\[\\lim_{x\\to2}\\frac{x^5-2^5}{x-2}\\] | Put n = 5 and a = 2 | \\[5\\cdot2^{5-1}\\] | Work out the power | \\[5\\cdot16=80\\] | Final answer | \\[80\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306209,
+    "tags": "",
+    "front": "Topic | Ratio of two power differences | Recall the formula | \\[\\lim_{x\\to a}\\frac{x^m-a^m}{x^n-a^n}={?}\\]\\(a\\gt 0,\\ n\\ne0\\). | Question · PDF Solved Ex 7 | Evaluate \\(\\lim_{x\\to1}\\dfrac{x^{15}-1}{x^{10}-1}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{x^m-a^m}{x^n-a^n}=\\frac{m}{n}\\,a^{m-n}\\] | Question · PDF Solved Ex 7 | Evaluate \\(\\lim_{x\\to1}\\dfrac{x^{15}-1}{x^{10}-1}\\). | Worked solution | Divide top and bottom by x - 1 | \\[\\frac{x^{15}-1}{x^{10}-1}=\\frac{\\dfrac{x^{15}-1^{15}}{x-1}}{\\dfrac{x^{10}-1^{10}}{x-1}}\\] | Limit of the top | \\[\\lim_{x\\to1}\\frac{x^{15}-1^{15}}{x-1}=15(1)^{14}=15\\] | Limit of the bottom | \\[\\lim_{x\\to1}\\frac{x^{10}-1^{10}}{x-1}=10(1)^{9}=10\\] | Apply the quotient law | \\[\\frac{15}{10}=\\frac32\\] | Final answer | \\[\\frac{3}{2}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306211,
+    "tags": "",
+    "front": "Topic | Shifted power limit | Recall the formula | \\[\\lim_{x\\to0}\\frac{(1+x)^n-1}{x}={?}\\] | Question · NCERT Ex 12.1 Q6 | Evaluate \\(\\lim_{x\\to0}\\dfrac{(x+1)^5-1}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{(1+x)^n-1}{x}=n\\] | Question · NCERT Ex 12.1 Q6 | Evaluate \\(\\lim_{x\\to0}\\dfrac{(x+1)^5-1}{x}\\). | Worked solution | Substitute y = x + 1 | \\[y=x+1,\\quad x=y-1\\] | Change the limit point | \\[x\\to0\\Rightarrow y\\to1\\] | Rewrite | \\[\\lim_{y\\to1}\\frac{y^5-1^5}{y-1}\\] | Use the power difference limit | \\[5(1)^4\\] | Multiply | \\[5(1)^4=5\\] | Final answer | \\[5\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306213,
+    "tags": "",
+    "front": "Topic | Square root difference limit | Recall the formula | \\[\\lim_{x\\to a}\\frac{\\sqrt{x}-\\sqrt{a}}{x-a}={?}\\]\\(a\\gt 0\\). | Question · Own question | Evaluate \\(\\lim_{x\\to9}\\dfrac{\\sqrt x-3}{x-9}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{\\sqrt x-\\sqrt a}{x-a}=\\frac{1}{2\\sqrt a}\\] | Question · Own question | Evaluate \\(\\lim_{x\\to9}\\dfrac{\\sqrt x-3}{x-9}\\). | Worked solution | Factor the bottom as a difference of squares | \\[x-9=(\\sqrt x-3)(\\sqrt x+3)\\] | Cancel the common factor | \\[\\frac{\\sqrt x-3}{(\\sqrt x-3)(\\sqrt x+3)}=\\frac{1}{\\sqrt x+3}\\] | Substitute x = 9 | \\[\\frac{1}{\\sqrt9+3}\\] | Simplify | \\[\\frac{1}{3+3}=\\frac16\\] | Final answer | \\[\\frac{1}{6}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306215,
+    "tags": "",
+    "front": "Topic | Root minus one over x | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\sqrt{1+x}-1}{x}={?}\\] | Question · PDF Solved Ex 8 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sqrt{1+x}-1}{x}\\) by rationalising.",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\sqrt{1+x}-1}{x}=\\frac12\\] | Question · PDF Solved Ex 8 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sqrt{1+x}-1}{x}\\) by rationalising. | Worked solution | Multiply by the conjugate over itself | \\[\\frac{\\sqrt{1+x}-1}{x}\\cdot\\frac{\\sqrt{1+x}+1}{\\sqrt{1+x}+1}\\] | Expand the top as a difference of squares | \\[\\frac{(1+x)-1}{x(\\sqrt{1+x}+1)}\\] | Simplify the top | \\[\\frac{x}{x(\\sqrt{1+x}+1)}\\] | Cancel x | \\[\\frac{1}{\\sqrt{1+x}+1}\\] | Substitute x = 0 | \\[\\frac{1}{\\sqrt1+1}=\\frac12\\] | Final answer | \\[\\frac{1}{2}\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306217,
+    "tags": "",
+    "front": "Topic | Recovering a limit from a ratio | Recall the formula | \\[\\lim_{x\\to a}\\frac{f(x)-c}{g(x)}=k,\\ \\lim_{x\\to a}g(x)=0\\ \\Rightarrow\\ \\lim_{x\\to a}f(x)={?}\\]\\(k\\) is finite. | Question · NCERT Ex 12.1 Q31 | If \\(\\lim_{x\\to1}\\dfrac{f(x)-2}{x^2-1}=\\pi\\), find \\(\\lim_{x\\to1}f(x)\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}f(x)=c\\] | Question · NCERT Ex 12.1 Q31 | If \\(\\lim_{x\\to1}\\dfrac{f(x)-2}{x^2-1}=\\pi\\), find \\(\\lim_{x\\to1}f(x)\\). | Worked solution | Rewrite f(x) - 2 as a product | \\[f(x)-2=\\frac{f(x)-2}{x^2-1}\\cdot(x^2-1)\\] | Apply the product law | \\[\\lim_{x\\to1}(f(x)-2)=\\pi\\cdot\\lim_{x\\to1}(x^2-1)\\] | Evaluate the second limit | \\[\\pi\\cdot0=0\\] | Add 2 | \\[\\lim_{x\\to1}f(x)=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "1 Limit Basics and Algebraic",
+    "nid": 1798585306219,
+    "tags": "",
+    "front": "Topic | Shifted power difference limit | Recall the formula | \\[\\lim_{x\\to a}\\frac{(x+c)^n-(a+c)^n}{x-a}={?}\\]\\(n\\) rational, \\(a+c\\gt 0\\). | Question · PDF E4 | Evaluate \\(\\lim_{x\\to a}\\dfrac{(x+2)^{5/3}-(a+2)^{5/3}}{x-a}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{(x+c)^n-(a+c)^n}{x-a}=n(a+c)^{n-1}\\] | Question · PDF E4 | Evaluate \\(\\lim_{x\\to a}\\dfrac{(x+2)^{5/3}-(a+2)^{5/3}}{x-a}\\). | Worked solution | Substitute y and b | \\[y=x+2,\\quad b=a+2\\] | Change the limit point | \\[x\\to a\\Rightarrow y\\to b\\] | Note the denominator | \\[x-a=y-b\\] | Rewrite | \\[\\lim_{y\\to b}\\frac{y^{5/3}-b^{5/3}}{y-b}\\] | Use the power difference limit | \\[\\frac53b^{5/3-1}\\] | Simplify and put back b | \\[\\frac53(a+2)^{2/3}\\] | Final answer | \\[\\frac{5}{3}(a+2)^{2/3}\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306221,
+    "tags": "",
+    "front": "Topic | Sandwich (squeeze) theorem | Recall the formula | \\[f\\le g\\le h\\text{ near }a,\\ \\lim_{x\\to a}f=\\lim_{x\\to a}h=l\\ \\Rightarrow\\ \\lim_{x\\to a}g={?}\\] | Question · Own question | Given \\(-x^2\\le x^2\\sin\\dfrac1x\\le x^2\\) for \\(x\\ne0\\), find \\(\\lim_{x\\to0}x^2\\sin\\dfrac1x\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}g(x)=l\\] | Question · Own question | Given \\(-x^2\\le x^2\\sin\\dfrac1x\\le x^2\\) for \\(x\\ne0\\), find \\(\\lim_{x\\to0}x^2\\sin\\dfrac1x\\). | Worked solution | Limit of the lower bound | \\[\\lim_{x\\to0}(-x^2)=0\\] | Limit of the upper bound | \\[\\lim_{x\\to0}x^2=0\\] | Both bounds agree, so squeeze | \\[\\lim_{x\\to0}x^2\\sin\\frac1x=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306223,
+    "tags": "",
+    "front": "Topic | Sine over its angle | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\sin x}{x}={?}\\]\\(x\\) in radians. | Question · PDF MCQ 4 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin5x}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\sin x}{x}=1\\] | Question · PDF MCQ 4 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin5x}{x}\\). | Worked solution | Multiply and divide by 5 | \\[\\frac{\\sin5x}{x}=5\\cdot\\frac{\\sin5x}{5x}\\] | Let t = 5x, which tends to 0 | \\[5\\lim_{t\\to0}\\frac{\\sin t}{t}\\] | Use the standard limit | \\[5\\cdot1=5\\] | Final answer | \\[5\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306225,
+    "tags": "",
+    "front": "Topic | Same quantity rule for sine | Recall the formula | \\[\\lim_{x\\to a}\\frac{\\sin g(x)}{g(x)}={?}\\]\\(g(x)\\to0\\), \\(g(x)\\ne0\\) near \\(a\\). | Question · Own question | Evaluate \\(\\lim_{x\\to2}\\dfrac{\\sin(x^2-4)}{x-2}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to a}\\frac{\\sin g(x)}{g(x)}=1\\] | Question · Own question | Evaluate \\(\\lim_{x\\to2}\\dfrac{\\sin(x^2-4)}{x-2}\\). | Worked solution | Multiply and divide by x + 2 | \\[\\frac{\\sin(x^2-4)}{x-2}=\\frac{\\sin(x^2-4)}{x^2-4}\\cdot(x+2)\\] | The angle tends to zero | \\[\\lim_{x\\to2}(x^2-4)=0\\] | Use the rule on the first factor | \\[\\lim_{x\\to2}\\frac{\\sin(x^2-4)}{x^2-4}=1\\] | Limit of the second factor | \\[\\lim_{x\\to2}(x+2)=4\\] | Multiply the limits | \\[1\\cdot4=4\\] | Final answer | \\[4\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306227,
+    "tags": "",
+    "front": "Topic | Tangent over its angle | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\tan x}{x}={?}\\]\\(x\\) in radians. | Question · PDF Section B9 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan2x}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\tan x}{x}=1\\] | Question · PDF Section B9 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan2x}{x}\\). | Worked solution | Multiply and divide by 2 | \\[\\frac{\\tan2x}{x}=2\\cdot\\frac{\\tan2x}{2x}\\] | Let t = 2x, which tends to 0 | \\[2\\lim_{t\\to0}\\frac{\\tan t}{t}\\] | Use the standard limit | \\[2\\cdot1=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306229,
+    "tags": "",
+    "front": "Topic | Cosine near zero | Recall the formula | \\[\\lim_{x\\to0}\\cos x={?}\\] | Question · NCERT Ex 12.1 Q19 | Evaluate \\(\\lim_{x\\to0}x\\sec x\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\cos x=1\\] | Question · NCERT Ex 12.1 Q19 | Evaluate \\(\\lim_{x\\to0}x\\sec x\\). | Worked solution | Write secant with cosine | \\[x\\sec x=\\frac{x}{\\cos x}\\] | Limit of the top | \\[\\lim_{x\\to0}x=0\\] | Limit of the bottom | \\[\\lim_{x\\to0}\\cos x=1\\] | Divide the limits | \\[\\frac01=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306231,
+    "tags": "",
+    "front": "Topic | One minus cosine over x | Recall the formula | \\[\\lim_{x\\to0}\\frac{1-\\cos x}{x}={?}\\] | Question · Own question | Evaluate \\(\\lim_{x\\to0}\\dfrac{1-\\cos3x}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{1-\\cos x}{x}=0\\] | Question · Own question | Evaluate \\(\\lim_{x\\to0}\\dfrac{1-\\cos3x}{x}\\). | Worked solution | Multiply and divide by 3 | \\[\\frac{1-\\cos3x}{x}=3\\cdot\\frac{1-\\cos3x}{3x}\\] | Let t = 3x, which tends to 0 | \\[3\\lim_{t\\to0}\\frac{1-\\cos t}{t}\\] | Use the standard limit | \\[3\\cdot0=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306233,
+    "tags": "",
+    "front": "Topic | One minus cosine over x squared | Recall the formula | \\[\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}={?}\\] | Question · PDF Section C4 | Evaluate \\(\\lim_{x\\to0}\\dfrac{x\\tan x}{1-\\cos x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\frac12\\] | Question · PDF Section C4 | Evaluate \\(\\lim_{x\\to0}\\dfrac{x\\tan x}{1-\\cos x}\\). | Worked solution | Divide top and bottom by x squared | \\[\\frac{x\\tan x}{1-\\cos x}=\\frac{\\dfrac{\\tan x}{x}}{\\dfrac{1-\\cos x}{x^2}}\\] | Limit of the top | \\[\\lim_{x\\to0}\\frac{\\tan x}{x}=1\\] | Limit of the bottom | \\[\\lim_{x\\to0}\\frac{1-\\cos x}{x^2}=\\frac12\\] | Divide | \\[\\frac{1}{1/2}=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306235,
+    "tags": "",
+    "front": "Topic | Squared-angle cosine limit | Recall the formula | \\[\\lim_{x\\to0}\\frac{1-\\cos ax}{x^2}={?}\\] | Question · PDF Solved Ex 15 | Evaluate \\(\\lim_{x\\to0}\\dfrac{1-\\cos6x}{x^2}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{1-\\cos ax}{x^2}=\\frac{a^2}{2}\\] | Question · PDF Solved Ex 15 | Evaluate \\(\\lim_{x\\to0}\\dfrac{1-\\cos6x}{x^2}\\). | Worked solution | Use the half angle identity | \\[1-\\cos6x=2\\sin^23x\\] | Substitute | \\[\\frac{2\\sin^23x}{x^2}\\] | Make the angle appear below | \\[2\\cdot9\\left(\\frac{\\sin3x}{3x}\\right)^2\\] | Use the sine limit | \\[18\\cdot1^2=18\\] | Final answer | \\[18\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306237,
+    "tags": "",
+    "front": "Topic | Difference of two cosines limit | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\cos ax-\\cos bx}{x^2}={?}\\] | Question · PDF E7 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\cos2x-\\cos4x}{x^2}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\cos ax-\\cos bx}{x^2}=\\frac{b^2-a^2}{2}\\] | Question · PDF E7 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\cos2x-\\cos4x}{x^2}\\). | Worked solution | Add and subtract 1 | \\[\\cos2x-\\cos4x=(1-\\cos4x)-(1-\\cos2x)\\] | Split the fraction | \\[\\frac{1-\\cos4x}{x^2}-\\frac{1-\\cos2x}{x^2}\\] | First limit | \\[\\lim_{x\\to0}\\frac{1-\\cos4x}{x^2}=\\frac{16}{2}=8\\] | Second limit | \\[\\lim_{x\\to0}\\frac{1-\\cos2x}{x^2}=\\frac{4}{2}=2\\] | Subtract | \\[8-2=6\\] | Final answer | \\[6\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306239,
+    "tags": "",
+    "front": "Topic | Sine over a linear term | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\sin ax}{bx}={?}\\]\\(b\\ne0\\). | Question · PDF Section B2 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin7x}{3x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\sin ax}{bx}=\\frac ab\\] | Question · PDF Section B2 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin7x}{3x}\\). | Worked solution | Make the angle appear below | \\[\\frac{\\sin7x}{3x}=\\frac73\\cdot\\frac{\\sin7x}{7x}\\] | Take the constant outside | \\[\\frac73\\lim_{x\\to0}\\frac{\\sin7x}{7x}\\] | Use the sine limit | \\[\\frac73\\cdot1=\\frac73\\] | Final answer | \\[\\frac{7}{3}\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306241,
+    "tags": "",
+    "front": "Topic | Ratio of two sines | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\sin ax}{\\sin bx}={?}\\]\\(a,b\\ne0\\). | Question · PDF Solved Ex 13 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin4x}{\\sin2x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\sin ax}{\\sin bx}=\\frac ab\\] | Question · PDF Solved Ex 13 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sin4x}{\\sin2x}\\). | Worked solution | Insert each angle | \\[\\frac{\\sin4x}{\\sin2x}=\\frac{\\sin4x}{4x}\\cdot\\frac{2x}{\\sin2x}\\cdot\\frac{4x}{2x}\\] | Cancel x in the last factor | \\[\\frac{4x}{2x}=2\\] | Apply the product law | \\[\\lim_{x\\to0}\\frac{\\sin4x}{4x}\\cdot\\lim_{x\\to0}\\frac{2x}{\\sin2x}\\cdot2\\] | Use the sine limit twice | \\[1\\cdot1\\cdot2=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306243,
+    "tags": "",
+    "front": "Topic | Tangent over sine | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\tan ax}{\\sin bx}={?}\\]\\(a,b\\ne0\\). | Question · PDF D1(b) | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan4x}{\\sin2x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\tan ax}{\\sin bx}=\\frac ab\\] | Question · PDF D1(b) | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan4x}{\\sin2x}\\). | Worked solution | Insert each angle | \\[\\frac{\\tan4x}{\\sin2x}=\\frac{\\tan4x}{4x}\\cdot\\frac{2x}{\\sin2x}\\cdot\\frac{4x}{2x}\\] | Cancel x in the last factor | \\[\\frac{4x}{2x}=2\\] | Apply the product law | \\[\\lim_{x\\to0}\\frac{\\tan4x}{4x}\\cdot\\lim_{x\\to0}\\frac{2x}{\\sin2x}\\cdot2\\] | Use both standard limits | \\[1\\cdot1\\cdot2=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306245,
+    "tags": "",
+    "front": "Topic | Shifting to a half pi limit | Recall the formula | \\[\\lim_{x\\to\\pi/2}\\frac{\\cos x}{\\frac{\\pi}{2}-x}={?}\\] | Question · PDF Solved Ex 16 | Evaluate \\(\\lim_{x\\to\\pi/2}\\dfrac{\\cos x}{\\frac\\pi2-x}\\) using a substitution.",
+    "back": "Complete formula | \\[\\lim_{x\\to\\pi/2}\\frac{\\cos x}{\\frac\\pi2-x}=1\\] | Question · PDF Solved Ex 16 | Evaluate \\(\\lim_{x\\to\\pi/2}\\dfrac{\\cos x}{\\frac\\pi2-x}\\) using a substitution. | Worked solution | Substitute h | \\[h=\\frac\\pi2-x\\] | Change the limit point | \\[x\\to\\frac\\pi2\\Rightarrow h\\to0\\] | Rewrite cosine | \\[\\cos x=\\cos\\left(\\frac\\pi2-h\\right)=\\sin h\\] | Rewrite the limit | \\[\\lim_{h\\to0}\\frac{\\sin h}{h}\\] | Use the sine limit | \\[\\lim_{h\\to0}\\frac{\\sin h}{h}=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306247,
+    "tags": "",
+    "front": "Topic | Sine limit at pi | Recall the formula | \\[\\lim_{x\\to\\pi}\\frac{\\sin x}{\\pi-x}={?}\\] | Question · PDF MCQ 26 | Evaluate \\(\\lim_{x\\to\\pi}\\dfrac{\\sin x}{\\pi-x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to\\pi}\\frac{\\sin x}{\\pi-x}=1\\] | Question · PDF MCQ 26 | Evaluate \\(\\lim_{x\\to\\pi}\\dfrac{\\sin x}{\\pi-x}\\). | Worked solution | Substitute h | \\[h=\\pi-x\\] | Change the limit point | \\[x\\to\\pi\\Rightarrow h\\to0\\] | Rewrite sine | \\[\\sin(\\pi-h)=\\sin h\\] | Rewrite the limit | \\[\\lim_{h\\to0}\\frac{\\sin h}{h}\\] | Use the sine limit | \\[\\lim_{h\\to0}\\frac{\\sin h}{h}=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "2 Trigonometric Limits",
+    "nid": 1798585306249,
+    "tags": "",
+    "front": "Topic | Sine squeeze inequality | Recall the formula | \\[\\text{For }0\\lt x\\lt\\tfrac{\\pi}{2}:\\quad {?}\\lt\\frac{\\sin x}{x}\\lt{?}\\]Give both bounds. | Question · PDF Result 3 | Use bounds on \\(\\dfrac{\\sin x}{x}\\) to prove its limit as \\(x\\to0^+\\).",
+    "back": "Complete formula | \\[\\cos x\\lt\\frac{\\sin x}{x}\\lt1\\qquad\\left(0\\lt x\\lt\\tfrac\\pi2\\right)\\] | Question · PDF Result 3 | Use bounds on \\(\\dfrac{\\sin x}{x}\\) to prove its limit as \\(x\\to0^+\\). | Worked solution | Compare triangle, sector and triangle areas on a unit circle | \\[\\tfrac12\\sin x\\lt\\tfrac12x\\lt\\tfrac12\\tan x\\] | Multiply by 2 | \\[\\sin x\\lt x\\lt\\tan x\\] | Divide by the positive number sin x | \\[1\\lt\\frac{x}{\\sin x}\\lt\\frac{1}{\\cos x}\\] | Take reciprocals, which reverses the signs | \\[\\cos x\\lt\\frac{\\sin x}{x}\\lt1\\] | Limit of the lower bound | \\[\\lim_{x\\to0^+}\\cos x=1\\] | Limit of the upper bound | \\[\\lim_{x\\to0^+}1=1\\] | Apply the sandwich theorem | \\[\\lim_{x\\to0^+}\\frac{\\sin x}{x}=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306251,
+    "tags": "",
+    "front": "Topic | Natural exponential limit | Recall the formula | \\[\\lim_{x\\to0}\\frac{e^x-1}{x}={?}\\] | Question · PDF Section B7 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{2x}-1}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{e^x-1}{x}=1\\] | Question · PDF Section B7 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{2x}-1}{x}\\). | Worked solution | Multiply and divide by 2 | \\[\\frac{e^{2x}-1}{x}=2\\cdot\\frac{e^{2x}-1}{2x}\\] | Let t = 2x, which tends to 0 | \\[2\\lim_{t\\to0}\\frac{e^t-1}{t}\\] | Use the standard limit | \\[2\\cdot1=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306253,
+    "tags": "",
+    "front": "Topic | Difference of two exponentials | Recall the formula | \\[\\lim_{x\\to0}\\frac{e^{ax}-e^{bx}}{x}={?}\\] | Question · PDF Section C11 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{4x}-e^{x}}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{e^{ax}-e^{bx}}{x}=a-b\\] | Question · PDF Section C11 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{4x}-e^{x}}{x}\\). | Worked solution | Subtract and add 1 | \\[\\frac{(e^{4x}-1)-(e^x-1)}{x}\\] | Split the fraction | \\[\\frac{e^{4x}-1}{x}-\\frac{e^x-1}{x}\\] | First limit | \\[\\lim_{x\\to0}\\frac{e^{4x}-1}{x}=4\\] | Second limit | \\[\\lim_{x\\to0}\\frac{e^{x}-1}{x}=1\\] | Subtract | \\[4-1=3\\] | Final answer | \\[3\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306255,
+    "tags": "",
+    "front": "Topic | General base exponential limit | Recall the formula | \\[\\lim_{x\\to0}\\frac{a^x-1}{x}={?}\\]\\(a\\gt 0\\). Here \\(\\log\\) means \\(\\log_e\\). | Question · PDF D2 P6 | Evaluate \\(\\lim_{x\\to0}\\dfrac{3^x-1}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{a^x-1}{x}=\\log_e a\\] | Question · PDF D2 P6 | Evaluate \\(\\lim_{x\\to0}\\dfrac{3^x-1}{x}\\). | Worked solution | Write the power with base e | \\[3^x=e^{x\\log3}\\] | Multiply and divide by log 3 | \\[\\frac{e^{x\\log3}-1}{x}=\\log3\\cdot\\frac{e^{x\\log3}-1}{x\\log3}\\] | Let t = x log 3, which tends to 0 | \\[\\log3\\lim_{t\\to0}\\frac{e^t-1}{t}\\] | Use the exponential limit | \\[\\log3\\cdot1=\\log3\\] | Final answer | \\[\\log 3\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306257,
+    "tags": "",
+    "front": "Topic | Difference of two general powers | Recall the formula | \\[\\lim_{x\\to0}\\frac{a^x-b^x}{x}={?}\\]\\(a,b\\gt 0\\). | Question · PDF Solved Ex 21 | Evaluate \\(\\lim_{x\\to0}\\dfrac{5^x-3^x}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{a^x-b^x}{x}=\\log_e\\frac ab\\] | Question · PDF Solved Ex 21 | Evaluate \\(\\lim_{x\\to0}\\dfrac{5^x-3^x}{x}\\). | Worked solution | Subtract and add 1 | \\[\\frac{(5^x-1)-(3^x-1)}{x}\\] | Split the fraction | \\[\\frac{5^x-1}{x}-\\frac{3^x-1}{x}\\] | First limit | \\[\\lim_{x\\to0}\\frac{5^x-1}{x}=\\log5\\] | Second limit | \\[\\lim_{x\\to0}\\frac{3^x-1}{x}=\\log3\\] | Combine the logarithms | \\[\\log5-\\log3=\\log\\frac53\\] | Final answer | \\[\\log\\frac{5}{3}\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306259,
+    "tags": "",
+    "front": "Topic | Logarithm quotient rule | Recall the formula | \\[\\log a-\\log b={?}\\]\\(a,b\\gt 0\\). | Question · PDF Solved Ex 21 | Write \\(\\log 5-\\log 3\\) as a single logarithm.",
+    "back": "Complete formula | \\[\\log a-\\log b=\\log\\frac ab\\] | Question · PDF Solved Ex 21 | Write \\(\\log 5-\\log 3\\) as a single logarithm. | Worked solution | Write 5 as a product | \\[5=\\frac53\\cdot3\\] | Use the log of a product | \\[\\log5=\\log\\frac53+\\log3\\] | Subtract log 3 | \\[\\log5-\\log3=\\log\\frac53\\] | Final answer | \\[\\log\\frac{5}{3}\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306261,
+    "tags": "",
+    "front": "Topic | Natural log limit | Recall the formula | \\[\\lim_{x\\to0}\\frac{\\log(1+x)}{x}={?}\\]\\(\\log\\) means \\(\\log_e\\). | Question · PDF Solved Ex 22 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\log(1+2x)}{\\sin x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{\\log(1+x)}{x}=1\\] | Question · PDF Solved Ex 22 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\log(1+2x)}{\\sin x}\\). | Worked solution | Insert 2x and x | \\[\\frac{\\log(1+2x)}{\\sin x}=\\frac{\\log(1+2x)}{2x}\\cdot\\frac{x}{\\sin x}\\cdot2\\] | Apply the product law | \\[\\lim_{x\\to0}\\frac{\\log(1+2x)}{2x}\\cdot\\lim_{x\\to0}\\frac{x}{\\sin x}\\cdot2\\] | Use both standard limits | \\[1\\cdot1\\cdot2=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306263,
+    "tags": "",
+    "front": "Topic | Linear approximation of the exponential | Recall the formula | \\[\\text{Tangent to }y=e^x\\text{ at }(0,1):\\quad y={?}\\] | Question · PDF Fig. 4 | Find the tangent to \\(y=e^x\\) at \\((0,1)\\) and use it to estimate \\(e^{0.01}\\).",
+    "back": "Complete formula | \\[y=1+x\\quad(\\text{so }e^x\\approx1+x\\text{ near }0)\\] | Question · PDF Fig. 4 | Find the tangent to \\(y=e^x\\) at \\((0,1)\\) and use it to estimate \\(e^{0.01}\\). | Worked solution | Differentiate (standard exponential derivative) | \\[\\frac{dy}{dx}=e^x\\] | Slope at x = 0 | \\[e^0=1\\] | Use the point slope form | \\[y-1=1(x-0)\\] | Solve for y | \\[y=1+x\\] | Put x = 0.01 | \\[e^{0.01}\\approx1+0.01=1.01\\] | Final answer | \\[y=1+x,\\ e^{0.01}\\approx1.01\\]"
+  },
+  {
+    "sub": "3 Exponential and Log Limits",
+    "nid": 1798585306265,
+    "tags": "",
+    "front": "Topic | Exponential limit about a shifted point | Recall the formula | \\[\\lim_{x\\to0}\\frac{e^{c+x}-e^{c}}{x}={?}\\]\\(c\\) is a constant. | Question · PDF E10 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{3+x}-e^3}{x}\\).",
+    "back": "Complete formula | \\[\\lim_{x\\to0}\\frac{e^{c+x}-e^c}{x}=e^c\\] | Question · PDF E10 | Evaluate \\(\\lim_{x\\to0}\\dfrac{e^{3+x}-e^3}{x}\\). | Worked solution | Split the exponent | \\[e^{3+x}=e^3e^x\\] | Take out the common factor | \\[\\frac{e^3(e^x-1)}{x}\\] | Take the constant outside | \\[e^3\\lim_{x\\to0}\\frac{e^x-1}{x}\\] | Use the exponential limit | \\[e^3\\cdot1=e^3\\] | Final answer | \\[e^3\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306267,
+    "tags": "",
+    "front": "Topic | Average rate of change | Recall the formula | \\[\\text{Average rate of change of }f\\text{ over }[x,x+h]={?}\\] | Question · PDF C12 | A van covers \\(s(t)=2t^2+3t\\) metres in \\(t\\) seconds. Find its average speed in the first 5 s.",
+    "back": "Complete formula | \\[\\frac{f(x+h)-f(x)}{h}\\] | Question · PDF C12 | A van covers \\(s(t)=2t^2+3t\\) metres in \\(t\\) seconds. Find its average speed in the first 5 s. | Worked solution | Value at t = 5 | \\[s(5)=2(25)+3(5)=65\\] | Value at t = 0 | \\[s(0)=0\\] | Divide the change in distance by the time | \\[\\frac{65-0}{5}=13\\] | Final answer | \\[13\\text{ m/s}\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306269,
+    "tags": "",
+    "front": "Topic | Instantaneous rate of change | Recall the formula | \\[\\text{Instantaneous rate of change of }f\\text{ at }x={?}\\]Write it as a limit. | Question · PDF Solved Ex 1 | For \\(s=4.9t^2\\), find the speed at \\(t=2\\) s.",
+    "back": "Complete formula | \\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\] | Question · PDF Solved Ex 1 | For \\(s=4.9t^2\\), find the speed at \\(t=2\\) s. | Worked solution | Average speed from 2 to 2 + h | \\[\\frac{4.9(2+h)^2-4.9(4)}{h}\\] | Expand the square | \\[\\frac{4.9(4+4h+h^2)-4.9(4)}{h}\\] | Cancel the constant terms | \\[\\frac{4.9(4h+h^2)}{h}\\] | Cancel h | \\[4.9(4+h)=19.6+4.9h\\] | Let h tend to 0 | \\[\\lim_{h\\to0}(19.6+4.9h)=19.6\\] | Final answer | \\[19.6\\text{ m/s}\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306271,
+    "tags": "",
+    "front": "Topic | Speed of a falling stone | Recall the formula | \\[s=4.9t^2\\ \\Rightarrow\\ v(t)={?}\\]Metres and seconds. | Question · PDF MCQ 30 | A stone falls \\(s=4.9t^2\\) metres. Find its speed at \\(t=1\\) s.",
+    "back": "Complete formula | \\[v(t)=\\frac{ds}{dt}=9.8t\\] | Question · PDF MCQ 30 | A stone falls \\(s=4.9t^2\\) metres. Find its speed at \\(t=1\\) s. | Worked solution | Differentiate with the constant multiple rule | \\[v=4.9\\,\\frac{d}{dt}t^2\\] | Apply the power rule | \\[v=4.9(2t)\\] | Multiply | \\[v=9.8t\\] | Put t = 1 | \\[v(1)=9.8\\] | Final answer | \\[9.8\\text{ m/s}\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306273,
+    "tags": "",
+    "front": "Topic | Velocity from position | Recall the formula | \\[\\text{Velocity }v={?}\\]Position is \\(s(t)\\). | Question · PDF Case 2 | A particle has \\(s=t^3-6t^2+9t\\). Find its velocity at \\(t=2\\).",
+    "back": "Complete formula | \\[v=\\frac{ds}{dt}\\] | Question · PDF Case 2 | A particle has \\(s=t^3-6t^2+9t\\). Find its velocity at \\(t=2\\). | Worked solution | Differentiate term by term | \\[v=\\frac{d}{dt}t^3-6\\frac{d}{dt}t^2+9\\frac{d}{dt}t\\] | Apply the power rule | \\[v=3t^2-12t+9\\] | Put t = 2 | \\[v(2)=3(4)-12(2)+9\\] | Simplify | \\[12-24+9=-3\\] | Final answer | \\[-3\\text{ m/s (moving back towards O)}\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306275,
+    "tags": "",
+    "front": "Topic | Average velocity | Recall the formula | \\[\\text{Average velocity over }[t_1,t_2]={?}\\]Position is \\(s(t)\\). | Question · PDF Case 2 | For \\(s=t^3-6t^2+9t\\), find the average velocity in the first 3 s.",
+    "back": "Complete formula | \\[\\frac{s(t_2)-s(t_1)}{t_2-t_1}\\] | Question · PDF Case 2 | For \\(s=t^3-6t^2+9t\\), find the average velocity in the first 3 s. | Worked solution | Value at t = 3 | \\[s(3)=27-54+27=0\\] | Value at t = 0 | \\[s(0)=0\\] | Apply the formula | \\[\\frac{s(3)-s(0)}{3-0}=\\frac{0-0}{3}\\] | Simplify | \\[\\frac03=0\\] | Final answer | \\[0\\text{ m/s}\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306277,
+    "tags": "",
+    "front": "Topic | Derivative at a point | Recall the formula | \\[f'(a)={?}\\]Definition using a limit. | Question · PDF Solved Ex 27 | Find the derivative of \\(f(x)=x^2\\) at \\(x=2\\) from the definition.",
+    "back": "Complete formula | \\[f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\quad(\\text{if the limit exists})\\] | Question · PDF Solved Ex 27 | Find the derivative of \\(f(x)=x^2\\) at \\(x=2\\) from the definition. | Worked solution | Put a = 2 | \\[f'(2)=\\lim_{h\\to0}\\frac{(2+h)^2-4}{h}\\] | Expand the square | \\[\\lim_{h\\to0}\\frac{4+4h+h^2-4}{h}\\] | Cancel 4 | \\[\\lim_{h\\to0}\\frac{4h+h^2}{h}\\] | Cancel h | \\[\\lim_{h\\to0}(4+h)\\] | Let h tend to 0 | \\[4+0=4\\] | Final answer | \\[4\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306279,
+    "tags": "",
+    "front": "Topic | First principle of differentiation | Recall the formula | \\[f'(x)={?}\\]Definition using a limit. | Question · PDF Section C5 | Differentiate \\(x^2+3x\\) from first principle.",
+    "back": "Complete formula | \\[f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}\\] | Question · PDF Section C5 | Differentiate \\(x^2+3x\\) from first principle. | Worked solution | Write the definition | \\[f'(x)=\\lim_{h\\to0}\\frac{(x+h)^2+3(x+h)-x^2-3x}{h}\\] | Expand | \\[\\lim_{h\\to0}\\frac{x^2+2xh+h^2+3x+3h-x^2-3x}{h}\\] | Cancel like terms | \\[\\lim_{h\\to0}\\frac{2xh+h^2+3h}{h}\\] | Cancel h | \\[\\lim_{h\\to0}(2x+h+3)\\] | Let h tend to 0 | \\[2x+3\\] | Final answer | \\[2x+3\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306281,
+    "tags": "",
+    "front": "Topic | Geometric meaning of the derivative | Recall the formula | \\[f'(a)={?}\\]Answer in words about the graph. | Question · PDF Section B12 | Find the slope of the tangent to \\(y=x^2+1\\) at \\(x=2\\).",
+    "back": "Complete formula | \\[f'(a)=\\text{slope of the tangent to }y=f(x)\\text{ at }x=a\\] | Question · PDF Section B12 | Find the slope of the tangent to \\(y=x^2+1\\) at \\(x=2\\). | Worked solution | Differentiate | \\[\\frac{dy}{dx}=2x\\] | Put x = 2 | \\[2(2)=4\\] | Final answer | \\[4\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306283,
+    "tags": "",
+    "front": "Topic | Equation of a tangent | Recall the formula | \\[\\text{Tangent to }y=f(x)\\text{ at }x=a:\\quad y-f(a)={?}\\] | Question · PDF Solved Ex 31 | Find the tangent to \\(y=x^2-2x\\) at \\(x=3\\).",
+    "back": "Complete formula | \\[y-f(a)=f'(a)(x-a)\\] | Question · PDF Solved Ex 31 | Find the tangent to \\(y=x^2-2x\\) at \\(x=3\\). | Worked solution | Find the point | \\[f(3)=9-6=3\\] | Differentiate | \\[f'(x)=2x-2\\] | Find the slope | \\[f'(3)=2(3)-2=4\\] | Use the point slope form | \\[y-3=4(x-3)\\] | Expand | \\[y-3=4x-12\\] | Add 3 | \\[y=4x-9\\] | Final answer | \\[y=4x-9\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306285,
+    "tags": "",
+    "front": "Topic | Horizontal tangent condition | Recall the formula | \\[\\text{Tangent parallel to the }x\\text{-axis}\\iff{?}\\] | Question · PDF Solved Ex 36 | Find the points on \\(f(x)=x^3-6x^2+9x\\) where the tangent is parallel to the x-axis.",
+    "back": "Complete formula | \\[f'(x)=0\\] | Question · PDF Solved Ex 36 | Find the points on \\(f(x)=x^3-6x^2+9x\\) where the tangent is parallel to the x-axis. | Worked solution | Differentiate | \\[f'(x)=3x^2-12x+9\\] | Set the slope to zero | \\[3x^2-12x+9=0\\] | Take out 3 | \\[3(x^2-4x+3)=0\\] | Factorise | \\[3(x-1)(x-3)=0\\] | Solve | \\[x=1\\ \\text{or}\\ x=3\\] | Height at x = 1 | \\[f(1)=1-6+9=4\\] | Height at x = 3 | \\[f(3)=27-54+27=0\\] | Final answer | \\[(1,4)\\text{ and }(3,0)\\]"
+  },
+  {
+    "sub": "4 Derivative Meaning and First Principle",
+    "nid": 1798585306287,
+    "tags": "",
+    "front": "Topic | Tangent parallel to a given line | Recall the formula | \\[\\text{Tangent to }y=f(x)\\text{ parallel to }y=mx+c\\iff{?}\\] | Question · PDF Case 1(d) | At which point of \\(y=x^2\\) is the tangent parallel to \\(y=6x+5\\)?",
+    "back": "Complete formula | \\[f'(x)=m\\] | Question · PDF Case 1(d) | At which point of \\(y=x^2\\) is the tangent parallel to \\(y=6x+5\\)? | Worked solution | Differentiate | \\[\\frac{dy}{dx}=2x\\] | Equate to the slope of the line | \\[2x=6\\] | Divide by 2 | \\[x=3\\] | Find y | \\[y=3^2=9\\] | Final answer | \\[(3,9)\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306289,
+    "tags": "",
+    "front": "Topic | Derivative of a constant | Recall the formula | \\[\\frac{d}{dx}(k)={?}\\]\\(k\\) is a constant. | Question · Own question | Differentiate \\(f(x)=\\cos\\dfrac{\\pi}{4}\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}(k)=0\\] | Question · Own question | Differentiate \\(f(x)=\\cos\\dfrac{\\pi}{4}\\). | Worked solution | The function has no x in it | \\[f(x)=\\frac{1}{\\sqrt2}\\] | Apply the definition | \\[f'(x)=\\lim_{h\\to0}\\frac{\\frac{1}{\\sqrt2}-\\frac{1}{\\sqrt2}}{h}\\] | Subtract on top | \\[\\lim_{h\\to0}\\frac{0}{h}=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306291,
+    "tags": "",
+    "front": "Topic | Constant multiple rule | Recall the formula | \\[\\frac{d}{dx}\\,[k\\,u]={?}\\]\\(k\\) constant, \\(u\\) a function of \\(x\\). | Question · Own question | Differentiate \\(7\\sin x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}[ku]=k\\,u'\\] | Question · Own question | Differentiate \\(7\\sin x\\). | Worked solution | Take the constant outside | \\[\\frac{d}{dx}(7\\sin x)=7\\frac{d}{dx}\\sin x\\] | Differentiate sine | \\[7\\cos x\\] | Final answer | \\[7\\cos x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306293,
+    "tags": "",
+    "front": "Topic | Sum and difference rule | Recall the formula | \\[\\frac{d}{dx}\\,[u\\pm v]={?}\\] | Question · PDF Section B5 | Differentiate \\(5\\sin x-2\\cos x\\).",
+    "back": "Complete formula | \\[(u\\pm v)'=u'\\pm v'\\] | Question · PDF Section B5 | Differentiate \\(5\\sin x-2\\cos x\\). | Worked solution | Differentiate each term | \\[5\\frac{d}{dx}\\sin x-2\\frac{d}{dx}\\cos x\\] | Use the trigonometric derivatives | \\[5\\cos x-2(-\\sin x)\\] | Simplify the sign | \\[5\\cos x+2\\sin x\\] | Final answer | \\[5\\cos x+2\\sin x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306295,
+    "tags": "",
+    "front": "Topic | Product (Leibnitz) rule | Recall the formula | \\[\\frac{d}{dx}(uv)={?}\\] | Question · PDF Solved Ex 33 | Differentiate \\((x^2+1)(x^3-2)\\) by the product rule.",
+    "back": "Complete formula | \\[(uv)'=u'v+uv'\\] | Question · PDF Solved Ex 33 | Differentiate \\((x^2+1)(x^3-2)\\) by the product rule. | Worked solution | Name the factors | \\[u=x^2+1,\\quad v=x^3-2\\] | Differentiate u | \\[u'=2x\\] | Differentiate v | \\[v'=3x^2\\] | Substitute in the rule | \\[2x(x^3-2)+(x^2+1)(3x^2)\\] | Expand | \\[2x^4-4x+3x^4+3x^2\\] | Collect like terms | \\[5x^4+3x^2-4x\\] | Final answer | \\[5x^4+3x^2-4x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306297,
+    "tags": "",
+    "front": "Topic | Change in a product (area model) | Recall the formula | \\[\\Delta(uv)={?}\\]Use \\(\\Delta u,\\Delta v\\). | Question · PDF Result 7 | \\(u=x,\\ v=x^2\\). Write \\(\\Delta(uv)\\) when \\(x\\) changes from 1 to 1.1.",
+    "back": "Complete formula | \\[\\Delta(uv)=v\\,\\Delta u+u\\,\\Delta v+\\Delta u\\,\\Delta v\\] | Question · PDF Result 7 | \\(u=x,\\ v=x^2\\). Write \\(\\Delta(uv)\\) when \\(x\\) changes from 1 to 1.1. | Worked solution | Old values | \\[u=1,\\quad v=1\\] | Change in u | \\[\\Delta u=1.1-1=0.1\\] | Change in v | \\[\\Delta v=1.21-1=0.21\\] | Substitute | \\[(1)(0.1)+(1)(0.21)+(0.1)(0.21)\\] | Multiply | \\[0.1+0.21+0.021\\] | Add | \\[0.331\\] | Final answer | \\[0.331\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306299,
+    "tags": "",
+    "front": "Topic | Quotient rule | Recall the formula | \\[\\frac{d}{dx}\\left(\\frac uv\\right)={?}\\]\\(v\\ne0\\). | Question · PDF Solved Ex 34 | Differentiate \\(\\dfrac{x+1}{x^2+1}\\).",
+    "back": "Complete formula | \\[\\left(\\frac uv\\right)'=\\frac{u'v-uv'}{v^2}\\] | Question · PDF Solved Ex 34 | Differentiate \\(\\dfrac{x+1}{x^2+1}\\). | Worked solution | Name the parts | \\[u=x+1,\\quad v=x^2+1\\] | Differentiate both | \\[u'=1,\\quad v'=2x\\] | Substitute | \\[\\frac{1\\cdot(x^2+1)-(x+1)(2x)}{(x^2+1)^2}\\] | Expand the product | \\[\\frac{x^2+1-2x^2-2x}{(x^2+1)^2}\\] | Collect terms | \\[\\frac{1-2x-x^2}{(x^2+1)^2}\\] | Final answer | \\[\\frac{1-2x-x^2}{(x^2+1)^2}\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306301,
+    "tags": "",
+    "front": "Topic | Reciprocal of a function | Recall the formula | \\[\\frac{d}{dx}\\left(\\frac1v\\right)={?}\\]\\(v\\ne0\\). | Question · NCERT Misc Q7 | Differentiate \\(\\dfrac{1}{ax^2+bx+c}\\).",
+    "back": "Complete formula | \\[\\left(\\frac1v\\right)'=-\\frac{v'}{v^2}\\] | Question · NCERT Misc Q7 | Differentiate \\(\\dfrac{1}{ax^2+bx+c}\\). | Worked solution | Name the bottom | \\[v=ax^2+bx+c\\] | Differentiate it | \\[v'=2ax+b\\] | Substitute | \\[-\\frac{2ax+b}{(ax^2+bx+c)^2}\\] | Final answer | \\[-\\frac{2ax+b}{(ax^2+bx+c)^2}\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306303,
+    "tags": "",
+    "front": "Topic | Power rule | Recall the formula | \\[\\frac{d}{dx}\\,x^n={?}\\]\\(n\\) real. | Question · PDF Section B4 | Differentiate \\(x^{-3}\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}x^n=n\\,x^{n-1}\\] | Question · PDF Section B4 | Differentiate \\(x^{-3}\\). | Worked solution | Identify the power | \\[n=-3\\] | Apply the rule | \\[-3x^{-3-1}\\] | Subtract in the exponent | \\[-3x^{-4}\\] | Final answer | \\[-3x^{-4}\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306305,
+    "tags": "",
+    "front": "Topic | Derivative of the reciprocal of x | Recall the formula | \\[\\frac{d}{dx}\\left(\\frac1x\\right)={?}\\]\\(x\\ne0\\). | Question · PDF Solved Ex 28 | Find the derivative of \\(\\dfrac1x\\) from first principle.",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\left(\\frac1x\\right)=-\\frac{1}{x^2}\\] | Question · PDF Solved Ex 28 | Find the derivative of \\(\\dfrac1x\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{\\frac{1}{x+h}-\\frac1x}{h}\\] | Take a common denominator | \\[\\lim_{h\\to0}\\frac{x-(x+h)}{h\\,x(x+h)}\\] | Simplify the top | \\[\\lim_{h\\to0}\\frac{-h}{h\\,x(x+h)}\\] | Cancel h | \\[\\lim_{h\\to0}\\frac{-1}{x(x+h)}\\] | Let h tend to 0 | \\[-\\frac{1}{x^2}\\] | Final answer | \\[-\\frac{1}{x^2}\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306307,
+    "tags": "",
+    "front": "Topic | Derivative of the square root | Recall the formula | \\[\\frac{d}{dx}\\sqrt{x}={?}\\]\\(x\\gt 0\\). | Question · PDF Solved Ex 29 | Find the derivative of \\(\\sqrt x\\) from first principle.",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sqrt x=\\frac{1}{2\\sqrt x}\\] | Question · PDF Solved Ex 29 | Find the derivative of \\(\\sqrt x\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{\\sqrt{x+h}-\\sqrt x}{h}\\] | Multiply by the conjugate over itself | \\[\\lim_{h\\to0}\\frac{\\sqrt{x+h}-\\sqrt x}{h}\\cdot\\frac{\\sqrt{x+h}+\\sqrt x}{\\sqrt{x+h}+\\sqrt x}\\] | Expand the top | \\[\\lim_{h\\to0}\\frac{(x+h)-x}{h(\\sqrt{x+h}+\\sqrt x)}\\] | Simplify the top | \\[\\lim_{h\\to0}\\frac{h}{h(\\sqrt{x+h}+\\sqrt x)}\\] | Cancel h | \\[\\lim_{h\\to0}\\frac{1}{\\sqrt{x+h}+\\sqrt x}\\] | Let h tend to 0 | \\[\\frac{1}{2\\sqrt x}\\] | Final answer | \\[\\frac{1}{2\\sqrt{x}}\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306309,
+    "tags": "",
+    "front": "Topic | Power of a linear expression | Recall the formula | \\[\\frac{d}{dx}(ax+b)^n={?}\\] | Question · NCERT Misc Q12 | Differentiate \\((2x+3)^5\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}(ax+b)^n=na(ax+b)^{n-1}\\] | Question · NCERT Misc Q12 | Differentiate \\((2x+3)^5\\). | Worked solution | Identify the numbers | \\[a=2,\\quad b=3,\\quad n=5\\] | Apply the result | \\[5\\cdot2\\,(2x+3)^{5-1}\\] | Simplify | \\[10(2x+3)^4\\] | Final answer | \\[10(2x+3)^4\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306311,
+    "tags": "",
+    "front": "Topic | Product of two linear powers | Recall the formula | \\[\\frac{d}{dx}\\left[(ax+b)^n(cx+d)^m\\right]={?}\\] | Question · NCERT Misc Q13 | Differentiate \\((x+1)^2(x-1)^3\\).",
+    "back": "Complete formula | \\[na(ax+b)^{n-1}(cx+d)^m+mc(ax+b)^n(cx+d)^{m-1}\\] | Question · NCERT Misc Q13 | Differentiate \\((x+1)^2(x-1)^3\\). | Worked solution | Name the factors | \\[u=(x+1)^2,\\quad v=(x-1)^3\\] | Differentiate u | \\[u'=2(x+1)\\] | Differentiate v | \\[v'=3(x-1)^2\\] | Use the product rule | \\[2(x+1)(x-1)^3+3(x+1)^2(x-1)^2\\] | Take out the common factors | \\[(x+1)(x-1)^2\\,[2(x-1)+3(x+1)]\\] | Simplify the bracket | \\[(x+1)(x-1)^2(5x+1)\\] | Final answer | \\[(x+1)(x-1)^2(5x+1)\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306313,
+    "tags": "",
+    "front": "Topic | Derivative of a linear fraction | Recall the formula | \\[\\frac{d}{dx}\\left(\\frac{ax+b}{cx+d}\\right)={?}\\] | Question · NCERT Misc Q5 | Differentiate \\(\\dfrac{x-2}{x+3}\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\left(\\frac{ax+b}{cx+d}\\right)=\\frac{ad-bc}{(cx+d)^2}\\] | Question · NCERT Misc Q5 | Differentiate \\(\\dfrac{x-2}{x+3}\\). | Worked solution | Identify the numbers | \\[a=1,\\ b=-2,\\ c=1,\\ d=3\\] | Work out the top | \\[ad-bc=(1)(3)-(-2)(1)\\] | Simplify | \\[3+2=5\\] | Put it over the squared bottom | \\[\\frac{5}{(x+3)^2}\\] | Final answer | \\[\\frac{5}{(x+3)^2}\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306315,
+    "tags": "",
+    "front": "Topic | Derivative of a general polynomial | Recall the formula | \\[\\frac{d}{dx}\\left(a_0+a_1x+a_2x^2+\\cdots+a_nx^n\\right)={?}\\] | Question · PDF D3(b) | If \\(f(x)=1+x+x^2+\\cdots+x^{50}\\), find \\(f'(1)\\).",
+    "back": "Complete formula | \\[a_1+2a_2x+\\cdots+n\\,a_nx^{n-1}\\] | Question · PDF D3(b) | If \\(f(x)=1+x+x^2+\\cdots+x^{50}\\), find \\(f'(1)\\). | Worked solution | Differentiate term by term | \\[f'(x)=1+2x+3x^2+\\cdots+50x^{49}\\] | Put x = 1 | \\[f'(1)=1+2+3+\\cdots+50\\] | Use the sum of natural numbers | \\[\\frac{50\\cdot51}{2}\\] | Multiply and divide | \\[\\frac{2550}{2}=1275\\] | Final answer | \\[1275\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306317,
+    "tags": "",
+    "front": "Topic | Derivative of sine | Recall the formula | \\[\\frac{d}{dx}\\sin x={?}\\]\\(x\\) in radians. | Question · PDF Solved Ex 38 | Differentiate \\(x^2\\sin x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sin x=\\cos x\\] | Question · PDF Solved Ex 38 | Differentiate \\(x^2\\sin x\\). | Worked solution | Name the factors | \\[u=x^2,\\quad v=\\sin x\\] | Differentiate both | \\[u'=2x,\\quad v'=\\cos x\\] | Use the product rule | \\[2x\\sin x+x^2\\cos x\\] | Final answer | \\[2x\\sin x+x^2\\cos x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306319,
+    "tags": "",
+    "front": "Topic | Derivative of cosine | Recall the formula | \\[\\frac{d}{dx}\\cos x={?}\\]\\(x\\) in radians. | Question · PDF Section B10 | Differentiate \\(x^2\\cos x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\cos x=-\\sin x\\] | Question · PDF Section B10 | Differentiate \\(x^2\\cos x\\). | Worked solution | Name the factors | \\[u=x^2,\\quad v=\\cos x\\] | Differentiate both | \\[u'=2x,\\quad v'=-\\sin x\\] | Use the product rule | \\[2x\\cos x+x^2(-\\sin x)\\] | Simplify the sign | \\[2x\\cos x-x^2\\sin x\\] | Final answer | \\[2x\\cos x-x^2\\sin x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306321,
+    "tags": "",
+    "front": "Topic | Derivative of tangent | Recall the formula | \\[\\frac{d}{dx}\\tan x={?}\\] | Question · PDF Solved Ex 40 | Differentiate \\(x\\tan x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\tan x=\\sec^2x\\] | Question · PDF Solved Ex 40 | Differentiate \\(x\\tan x\\). | Worked solution | Name the factors | \\[u=x,\\quad v=\\tan x\\] | Differentiate both | \\[u'=1,\\quad v'=\\sec^2x\\] | Use the product rule | \\[\\tan x+x\\sec^2x\\] | Final answer | \\[\\tan x+x\\sec^2 x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306323,
+    "tags": "",
+    "front": "Topic | Derivative of cosecant | Recall the formula | \\[\\frac{d}{dx}\\csc x={?}\\] | Question · PDF H16 | Differentiate \\(3\\cot x-4\\csc x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\csc x=-\\csc x\\cot x\\] | Question · PDF H16 | Differentiate \\(3\\cot x-4\\csc x\\). | Worked solution | Differentiate each term | \\[3\\frac{d}{dx}\\cot x-4\\frac{d}{dx}\\csc x\\] | Use both derivatives | \\[3(-\\csc^2x)-4(-\\csc x\\cot x)\\] | Simplify the signs | \\[-3\\csc^2x+4\\csc x\\cot x\\] | Final answer | \\[-3\\csc^2 x+4\\csc x\\cot x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306325,
+    "tags": "",
+    "front": "Topic | Derivative of secant | Recall the formula | \\[\\frac{d}{dx}\\sec x={?}\\] | Question · PDF Section G Q10 | Differentiate \\(\\sec x+\\tan x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sec x=\\sec x\\tan x\\] | Question · PDF Section G Q10 | Differentiate \\(\\sec x+\\tan x\\). | Worked solution | Differentiate each term | \\[\\frac{d}{dx}\\sec x+\\frac{d}{dx}\\tan x\\] | Use both derivatives | \\[\\sec x\\tan x+\\sec^2x\\] | Take out sec x | \\[\\sec x(\\sec x+\\tan x)\\] | Final answer | \\[\\sec x(\\sec x+\\tan x)\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306327,
+    "tags": "",
+    "front": "Topic | Derivative of cotangent | Recall the formula | \\[\\frac{d}{dx}\\cot x={?}\\] | Question · PDF D2 P10 | Differentiate \\(\\tan x+\\cot x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\cot x=-\\csc^2x\\] | Question · PDF D2 P10 | Differentiate \\(\\tan x+\\cot x\\). | Worked solution | Differentiate each term | \\[\\frac{d}{dx}\\tan x+\\frac{d}{dx}\\cot x\\] | Use both derivatives | \\[\\sec^2x+(-\\csc^2x)\\] | Simplify | \\[\\sec^2x-\\csc^2x\\] | Final answer | \\[\\sec^2 x-\\csc^2 x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306329,
+    "tags": "",
+    "front": "Topic | Sine of a doubled angle | Recall the formula | \\[\\frac{d}{dx}\\sin 2x={?}\\] | Question · PDF Solved Ex 30 | Find the derivative of \\(\\sin2x\\) from first principle.",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sin2x=2\\cos2x\\] | Question · PDF Solved Ex 30 | Find the derivative of \\(\\sin2x\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{\\sin(2x+2h)-\\sin2x}{h}\\] | Use the sine difference identity | \\[\\lim_{h\\to0}\\frac{2\\cos(2x+h)\\sin h}{h}\\] | Separate the factors | \\[2\\lim_{h\\to0}\\cos(2x+h)\\cdot\\lim_{h\\to0}\\frac{\\sin h}{h}\\] | Take both limits | \\[2\\cos2x\\cdot1=2\\cos2x\\] | Final answer | \\[2\\cos 2x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306331,
+    "tags": "",
+    "front": "Topic | Derivative of sine squared | Recall the formula | \\[\\frac{d}{dx}\\sin^2x={?}\\] | Question · PDF Solved Ex 37 | Differentiate \\(\\sin^2x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sin^2x=2\\sin x\\cos x=\\sin2x\\] | Question · PDF Solved Ex 37 | Differentiate \\(\\sin^2x\\). | Worked solution | Write as a product | \\[\\sin^2x=\\sin x\\cdot\\sin x\\] | Use the product rule | \\[\\cos x\\sin x+\\sin x\\cos x\\] | Add like terms | \\[2\\sin x\\cos x\\] | Use the double angle identity | \\[\\sin2x\\] | Final answer | \\[\\sin 2x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306333,
+    "tags": "",
+    "front": "Topic | Derivative of a power of sine | Recall the formula | \\[\\frac{d}{dx}\\sin^n x={?}\\] | Question · NCERT Misc Q19 | Differentiate \\(\\sin^nx\\) from first principle.",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sin^nx=n\\sin^{n-1}x\\cos x\\] | Question · NCERT Misc Q19 | Differentiate \\(\\sin^nx\\) from first principle. | Worked solution | Name the two values | \\[u=\\sin(x+h),\\quad v=\\sin x\\] | Multiply and divide by u - v | \\[\\frac{u^n-v^n}{h}=\\frac{u^n-v^n}{u-v}\\cdot\\frac{u-v}{h}\\] | As h tends to 0, u tends to v | \\[\\lim_{u\\to v}\\frac{u^n-v^n}{u-v}=nv^{n-1}\\] | Derivative of sine from its definition | \\[\\lim_{h\\to0}\\frac{\\sin(x+h)-\\sin x}{h}=\\cos x\\] | Multiply the limits | \\[n\\sin^{n-1}x\\cos x\\] | Final answer | \\[n\\sin^{n-1}x\\cos x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306335,
+    "tags": "",
+    "front": "Topic | Derivative of sine times cosine | Recall the formula | \\[\\frac{d}{dx}(\\sin x\\cos x)={?}\\]Give a single term. | Question · NCERT Ex 12.2 Q11(i) | Differentiate \\(\\sin x\\cos x\\).",
+    "back": "Complete formula | \\[\\frac{d}{dx}(\\sin x\\cos x)=\\cos2x\\] | Question · NCERT Ex 12.2 Q11(i) | Differentiate \\(\\sin x\\cos x\\). | Worked solution | Use the product rule | \\[\\cos x\\cdot\\cos x+\\sin x(-\\sin x)\\] | Multiply out | \\[\\cos^2x-\\sin^2x\\] | Use the double angle identity | \\[\\cos2x\\] | Final answer | \\[\\cos 2x\\]"
+  },
+  {
+    "sub": "5 Derivative Rules and Results",
+    "nid": 1798585306337,
+    "tags": "",
+    "front": "Topic | Derivative of a shifted sine | Recall the formula | \\[\\frac{d}{dx}\\sin(x+a)={?}\\]\\(a\\) is a constant. | Question · NCERT Misc Q1(iii) | Differentiate \\(\\sin(x+1)\\) from first principle.",
+    "back": "Complete formula | \\[\\frac{d}{dx}\\sin(x+a)=\\cos(x+a)\\] | Question · NCERT Misc Q1(iii) | Differentiate \\(\\sin(x+1)\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{\\sin(x+1+h)-\\sin(x+1)}{h}\\] | Use the sine difference identity | \\[\\lim_{h\\to0}\\frac{2\\cos\\left(x+1+\\frac h2\\right)\\sin\\frac h2}{h}\\] | Rearrange | \\[\\lim_{h\\to0}\\cos\\left(x+1+\\frac h2\\right)\\cdot\\frac{\\sin(h/2)}{h/2}\\] | Take both limits | \\[\\cos(x+1)\\cdot1=\\cos(x+1)\\] | Final answer | \\[\\cos(x+1)\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306339,
+    "tags": "",
+    "front": "Topic | Difference of squares | Recall the formula | \\[a^2-b^2={?}\\] | Question · PDF Section C1 | Evaluate \\(\\lim_{x\\to2}\\dfrac{x^3-8}{x^2-4}\\).",
+    "back": "Complete formula | \\[a^2-b^2=(a-b)(a+b)\\] | Question · PDF Section C1 | Evaluate \\(\\lim_{x\\to2}\\dfrac{x^3-8}{x^2-4}\\). | Worked solution | Factor the bottom | \\[x^2-4=(x-2)(x+2)\\] | Factor the top as a difference of cubes | \\[x^3-8=(x-2)(x^2+2x+4)\\] | Cancel x - 2 | \\[\\frac{x^2+2x+4}{x+2}\\] | Substitute x = 2 | \\[\\frac{4+4+4}{2+2}\\] | Divide | \\[\\frac{12}{4}=3\\] | Final answer | \\[3\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306341,
+    "tags": "",
+    "front": "Topic | Factorising a difference of nth powers | Recall the formula | \\[x^n-a^n={?}\\]\\(n\\) a positive integer. | Question · PDF Result 1 | Factorise \\(x^4-1\\) and find \\(\\lim_{x\\to1}\\dfrac{x^4-1}{x-1}\\).",
+    "back": "Complete formula | \\[x^n-a^n=(x-a)(x^{n-1}+x^{n-2}a+\\cdots+xa^{n-2}+a^{n-1})\\] | Question · PDF Result 1 | Factorise \\(x^4-1\\) and find \\(\\lim_{x\\to1}\\dfrac{x^4-1}{x-1}\\). | Worked solution | Put n = 4 and a = 1 | \\[x^4-1=(x-1)(x^3+x^2+x+1)\\] | Cancel x - 1 | \\[\\frac{x^4-1}{x-1}=x^3+x^2+x+1\\] | Substitute x = 1 | \\[1+1+1+1\\] | Add | \\[4\\] | Final answer | \\[4\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306343,
+    "tags": "",
+    "front": "Topic | Rationalising with a conjugate | Recall the formula | \\[(\\sqrt p-\\sqrt q)(\\sqrt p+\\sqrt q)={?}\\]\\(p,q\\ge0\\). | Question · PDF Section C2 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sqrt{4+x}-2}{x}\\).",
+    "back": "Complete formula | \\[(\\sqrt p-\\sqrt q)(\\sqrt p+\\sqrt q)=p-q\\] | Question · PDF Section C2 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\sqrt{4+x}-2}{x}\\). | Worked solution | Multiply by the conjugate over itself | \\[\\frac{\\sqrt{4+x}-2}{x}\\cdot\\frac{\\sqrt{4+x}+2}{\\sqrt{4+x}+2}\\] | Apply the identity on top | \\[\\frac{(4+x)-4}{x(\\sqrt{4+x}+2)}\\] | Simplify the top | \\[\\frac{x}{x(\\sqrt{4+x}+2)}\\] | Cancel x | \\[\\frac{1}{\\sqrt{4+x}+2}\\] | Substitute x = 0 | \\[\\frac{1}{2+2}=\\frac14\\] | Final answer | \\[\\frac{1}{4}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306345,
+    "tags": "",
+    "front": "Topic | Binomial expansion | Recall the formula | \\[(x+h)^n={?}\\]\\(n\\) a positive integer. | Question · NCERT Ex 12.2 Q4(i) | Differentiate \\(x^3-27\\) from first principle.",
+    "back": "Complete formula | \\[(x+h)^n=x^n+nx^{n-1}h+{}^nC_2x^{n-2}h^2+\\cdots+h^n\\] | Question · NCERT Ex 12.2 Q4(i) | Differentiate \\(x^3-27\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{(x+h)^3-27-x^3+27}{h}\\] | Expand with n = 3 | \\[\\lim_{h\\to0}\\frac{x^3+3x^2h+3xh^2+h^3-x^3}{h}\\] | Cancel x cubed | \\[\\lim_{h\\to0}\\frac{3x^2h+3xh^2+h^3}{h}\\] | Cancel h | \\[\\lim_{h\\to0}(3x^2+3xh+h^2)\\] | Let h tend to 0 | \\[3x^2\\] | Final answer | \\[3x^2\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306347,
+    "tags": "",
+    "front": "Topic | Sum of the first n natural numbers | Recall the formula | \\[1+2+3+\\cdots+n={?}\\] | Question · Own question | Find \\(1+2+\\cdots+100\\).",
+    "back": "Complete formula | \\[1+2+\\cdots+n=\\frac{n(n+1)}{2}\\] | Question · Own question | Find \\(1+2+\\cdots+100\\). | Worked solution | Put n = 100 | \\[\\frac{100(101)}{2}\\] | Multiply | \\[\\frac{10100}{2}\\] | Divide | \\[5050\\] | Final answer | \\[5050\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306349,
+    "tags": "",
+    "front": "Topic | Sum of squares of sine plus and minus cosine | Recall the formula | \\[(\\sin x+\\cos x)^2+(\\sin x-\\cos x)^2={?}\\] | Question · NCERT Misc Q17 | Differentiate \\(\\dfrac{\\sin x+\\cos x}{\\sin x-\\cos x}\\).",
+    "back": "Complete formula | \\[(\\sin x+\\cos x)^2+(\\sin x-\\cos x)^2=2\\] | Question · NCERT Misc Q17 | Differentiate \\(\\dfrac{\\sin x+\\cos x}{\\sin x-\\cos x}\\). | Worked solution | Name the parts | \\[u=\\sin x+\\cos x,\\quad v=\\sin x-\\cos x\\] | Differentiate both | \\[u'=\\cos x-\\sin x,\\quad v'=\\cos x+\\sin x\\] | Use the quotient rule | \\[\\frac{(\\cos x-\\sin x)v-u(\\cos x+\\sin x)}{v^2}\\] | Note that u' = -v and v' = u | \\[\\frac{-v^2-u^2}{v^2}\\] | Apply the identity | \\[\\frac{-2}{(\\sin x-\\cos x)^2}\\] | Final answer | \\[\\frac{-2}{(\\sin x-\\cos x)^2}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306351,
+    "tags": "",
+    "front": "Topic | Pythagorean identity | Recall the formula | \\[\\sin^2x+\\cos^2x={?}\\] | Question · PDF Result 8 | Show that \\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\) using the quotient rule.",
+    "back": "Complete formula | \\[\\sin^2x+\\cos^2x=1\\] | Question · PDF Result 8 | Show that \\(\\dfrac{d}{dx}\\tan x=\\sec^2x\\) using the quotient rule. | Worked solution | Write tangent as a quotient | \\[\\tan x=\\frac{\\sin x}{\\cos x}\\] | Use the quotient rule | \\[\\frac{\\cos x\\cos x-\\sin x(-\\sin x)}{\\cos^2x}\\] | Multiply out | \\[\\frac{\\cos^2x+\\sin^2x}{\\cos^2x}\\] | Apply the identity | \\[\\frac{1}{\\cos^2x}\\] | Write as secant | \\[\\sec^2x\\] | Final answer | \\[\\sec^2 x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306353,
+    "tags": "",
+    "front": "Topic | Secant and tangent identity | Recall the formula | \\[1-\\sec^2x={?}\\] | Question · NCERT Misc Q29 | Differentiate \\((x+\\sec x)(x-\\tan x)\\).",
+    "back": "Complete formula | \\[1-\\sec^2x=-\\tan^2x\\] | Question · NCERT Misc Q29 | Differentiate \\((x+\\sec x)(x-\\tan x)\\). | Worked solution | Name the factors | \\[u=x+\\sec x,\\quad v=x-\\tan x\\] | Differentiate u | \\[u'=1+\\sec x\\tan x\\] | Differentiate v | \\[v'=1-\\sec^2x\\] | Use the product rule | \\[(1+\\sec x\\tan x)(x-\\tan x)+(x+\\sec x)(1-\\sec^2x)\\] | Apply the identity | \\[(1+\\sec x\\tan x)(x-\\tan x)-(x+\\sec x)\\tan^2x\\] | Final answer | \\[(1+\\sec x\\tan x)(x-\\tan x)-(x+\\sec x)\\tan^2 x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306355,
+    "tags": "",
+    "front": "Topic | Tangent as a ratio | Recall the formula | \\[\\tan x={?}\\]Use sine and cosine. | Question · PDF Solved Ex 14 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan x}{x}\\) from the sine limit.",
+    "back": "Complete formula | \\[\\tan x=\\frac{\\sin x}{\\cos x}\\] | Question · PDF Solved Ex 14 | Evaluate \\(\\lim_{x\\to0}\\dfrac{\\tan x}{x}\\) from the sine limit. | Worked solution | Rewrite tangent | \\[\\frac{\\tan x}{x}=\\frac{\\sin x}{x}\\cdot\\frac{1}{\\cos x}\\] | Limit of the first factor | \\[\\lim_{x\\to0}\\frac{\\sin x}{x}=1\\] | Limit of the second factor | \\[\\lim_{x\\to0}\\frac{1}{\\cos x}=1\\] | Multiply the limits | \\[1\\cdot1=1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306357,
+    "tags": "",
+    "front": "Topic | Secant as a reciprocal | Recall the formula | \\[\\sec x={?}\\]Use sine and cosine. | Question · PDF Oral drill 7 | Differentiate \\(\\dfrac{1}{\\cos x}\\).",
+    "back": "Complete formula | \\[\\sec x=\\frac{1}{\\cos x}\\] | Question · PDF Oral drill 7 | Differentiate \\(\\dfrac{1}{\\cos x}\\). | Worked solution | Use the reciprocal rule | \\[-\\frac{-\\sin x}{\\cos^2x}\\] | Simplify the signs | \\[\\frac{\\sin x}{\\cos^2x}\\] | Split the fraction | \\[\\frac{1}{\\cos x}\\cdot\\frac{\\sin x}{\\cos x}\\] | Name each ratio | \\[\\sec x\\tan x\\] | Final answer | \\[\\sec x\\tan x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306359,
+    "tags": "",
+    "front": "Topic | Cosecant as a reciprocal | Recall the formula | \\[\\csc x={?}\\]Use sine and cosine. | Question · PDF Result 8 | Differentiate \\(\\dfrac{1}{\\sin x}\\).",
+    "back": "Complete formula | \\[\\csc x=\\frac{1}{\\sin x}\\] | Question · PDF Result 8 | Differentiate \\(\\dfrac{1}{\\sin x}\\). | Worked solution | Use the reciprocal rule | \\[-\\frac{\\cos x}{\\sin^2x}\\] | Split the fraction | \\[-\\frac{1}{\\sin x}\\cdot\\frac{\\cos x}{\\sin x}\\] | Name each ratio | \\[-\\csc x\\cot x\\] | Final answer | \\[-\\csc x\\cot x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306361,
+    "tags": "",
+    "front": "Topic | Cotangent as a ratio | Recall the formula | \\[\\cot x={?}\\]Use sine and cosine. | Question · PDF Result 8 | Differentiate \\(\\dfrac{\\cos x}{\\sin x}\\).",
+    "back": "Complete formula | \\[\\cot x=\\frac{\\cos x}{\\sin x}\\] | Question · PDF Result 8 | Differentiate \\(\\dfrac{\\cos x}{\\sin x}\\). | Worked solution | Use the quotient rule | \\[\\frac{-\\sin x\\sin x-\\cos x\\cos x}{\\sin^2x}\\] | Take out the minus sign | \\[\\frac{-(\\sin^2x+\\cos^2x)}{\\sin^2x}\\] | Apply the Pythagorean identity | \\[\\frac{-1}{\\sin^2x}\\] | Write as cosecant | \\[-\\csc^2x\\] | Final answer | \\[-\\csc^2 x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306363,
+    "tags": "",
+    "front": "Topic | Half angle form of one minus cosine | Recall the formula | \\[1-\\cos\\theta={?}\\]Use half the angle. | Question · PDF Result 2 | Evaluate \\(\\lim_{x\\to0}\\dfrac{1-\\cos x}{x}\\).",
+    "back": "Complete formula | \\[1-\\cos\\theta=2\\sin^2\\frac\\theta2\\] | Question · PDF Result 2 | Evaluate \\(\\lim_{x\\to0}\\dfrac{1-\\cos x}{x}\\). | Worked solution | Apply the identity | \\[\\frac{1-\\cos x}{x}=\\frac{2\\sin^2(x/2)}{x}\\] | Separate one sine factor | \\[\\frac{\\sin(x/2)}{x/2}\\cdot\\sin\\frac x2\\] | Limit of the first factor | \\[\\lim_{x\\to0}\\frac{\\sin(x/2)}{x/2}=1\\] | Limit of the second factor | \\[\\lim_{x\\to0}\\sin\\frac x2=0\\] | Multiply | \\[1\\cdot0=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306365,
+    "tags": "",
+    "front": "Topic | Double angle for sine | Recall the formula | \\[2\\sin x\\cos x={?}\\]Write as one trig function. | Question · PDF Solved Ex 37 | Evaluate \\(2\\sin\\dfrac{\\pi}{4}\\cos\\dfrac{\\pi}{4}\\).",
+    "back": "Complete formula | \\[2\\sin x\\cos x=\\sin2x\\] | Question · PDF Solved Ex 37 | Evaluate \\(2\\sin\\dfrac{\\pi}{4}\\cos\\dfrac{\\pi}{4}\\). | Worked solution | Put x = pi/4 in the identity | \\[\\sin\\left(2\\cdot\\frac\\pi4\\right)\\] | Simplify the angle | \\[\\sin\\frac\\pi2\\] | Use the standard value | \\[1\\] | Final answer | \\[1\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306367,
+    "tags": "",
+    "front": "Topic | Double angle for cosine | Recall the formula | \\[\\cos^2x-\\sin^2x={?}\\]Write as one trig function. | Question · PDF MCQ 29 | If \\(f(x)=\\sin x\\cos x\\), find \\(f'(x)\\).",
+    "back": "Complete formula | \\[\\cos^2x-\\sin^2x=\\cos2x\\] | Question · PDF MCQ 29 | If \\(f(x)=\\sin x\\cos x\\), find \\(f'(x)\\). | Worked solution | Use the product rule | \\[\\cos x\\cos x+\\sin x(-\\sin x)\\] | Multiply out | \\[\\cos^2x-\\sin^2x\\] | Apply the identity | \\[\\cos2x\\] | Final answer | \\[\\cos 2x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306369,
+    "tags": "",
+    "front": "Topic | Difference of two sines | Recall the formula | \\[\\sin C-\\sin D={?}\\]Write as a product. | Question · PDF Result 6 | Differentiate \\(\\sin x\\) from first principle.",
+    "back": "Complete formula | \\[\\sin C-\\sin D=2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}\\] | Question · PDF Result 6 | Differentiate \\(\\sin x\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{\\sin(x+h)-\\sin x}{h}\\] | Apply the identity | \\[\\lim_{h\\to0}\\frac{2\\cos\\left(x+\\frac h2\\right)\\sin\\frac h2}{h}\\] | Rearrange | \\[\\lim_{h\\to0}\\cos\\left(x+\\frac h2\\right)\\cdot\\frac{\\sin(h/2)}{h/2}\\] | Take both limits | \\[\\cos x\\cdot1=\\cos x\\] | Final answer | \\[\\cos x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306371,
+    "tags": "",
+    "front": "Topic | Difference of two cosines | Recall the formula | \\[\\cos C-\\cos D={?}\\]Write as a product. | Question · PDF Section G Q4 | Differentiate \\(\\cos x\\) from first principle.",
+    "back": "Complete formula | \\[\\cos C-\\cos D=-2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}\\] | Question · PDF Section G Q4 | Differentiate \\(\\cos x\\) from first principle. | Worked solution | Write the definition | \\[\\lim_{h\\to0}\\frac{\\cos(x+h)-\\cos x}{h}\\] | Apply the identity | \\[\\lim_{h\\to0}\\frac{-2\\sin\\left(x+\\frac h2\\right)\\sin\\frac h2}{h}\\] | Rearrange | \\[-\\lim_{h\\to0}\\sin\\left(x+\\frac h2\\right)\\cdot\\frac{\\sin(h/2)}{h/2}\\] | Take both limits | \\[-\\sin x\\cdot1=-\\sin x\\] | Final answer | \\[-\\sin x\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306373,
+    "tags": "",
+    "front": "Topic | Cosine of a difference | Recall the formula | \\[\\cos A\\cos B+\\sin A\\sin B={?}\\]Write as one trig function. | Question · NCERT Misc Q21 | Differentiate \\(\\dfrac{\\sin(x+a)}{\\cos x}\\).",
+    "back": "Complete formula | \\[\\cos A\\cos B+\\sin A\\sin B=\\cos(A-B)\\] | Question · NCERT Misc Q21 | Differentiate \\(\\dfrac{\\sin(x+a)}{\\cos x}\\). | Worked solution | Use the quotient rule | \\[\\frac{\\cos(x+a)\\cos x-\\sin(x+a)(-\\sin x)}{\\cos^2x}\\] | Simplify the signs | \\[\\frac{\\cos(x+a)\\cos x+\\sin(x+a)\\sin x}{\\cos^2x}\\] | Apply the identity | \\[\\frac{\\cos((x+a)-x)}{\\cos^2x}\\] | Simplify the angle | \\[\\frac{\\cos a}{\\cos^2x}\\] | Final answer | \\[\\frac{\\cos a}{\\cos^2 x}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306375,
+    "tags": "",
+    "front": "Topic | Complementary angle | Recall the formula | \\[\\cos\\left(\\frac{\\pi}{2}-h\\right)={?}\\] | Question · PDF Solved Ex 16 | Find \\(\\cos\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{6}\\right)\\).",
+    "back": "Complete formula | \\[\\cos\\left(\\frac\\pi2-h\\right)=\\sin h\\] | Question · PDF Solved Ex 16 | Find \\(\\cos\\left(\\dfrac{\\pi}{2}-\\dfrac{\\pi}{6}\\right)\\). | Worked solution | Put h = pi/6 | \\[\\cos\\left(\\frac\\pi2-\\frac\\pi6\\right)=\\sin\\frac\\pi6\\] | Use the standard value | \\[\\sin\\frac\\pi6=\\frac12\\] | Final answer | \\[\\frac{1}{2}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306377,
+    "tags": "",
+    "front": "Topic | Sine of a supplement | Recall the formula | \\[\\sin(\\pi-h)={?}\\] | Question · NCERT Ex 12.1 Q15 | Evaluate \\(\\lim_{x\\to\\pi}\\dfrac{\\sin(\\pi-x)}{\\pi(\\pi-x)}\\).",
+    "back": "Complete formula | \\[\\sin(\\pi-h)=\\sin h\\] | Question · NCERT Ex 12.1 Q15 | Evaluate \\(\\lim_{x\\to\\pi}\\dfrac{\\sin(\\pi-x)}{\\pi(\\pi-x)}\\). | Worked solution | Substitute h | \\[h=\\pi-x\\] | Change the limit point | \\[x\\to\\pi\\Rightarrow h\\to0\\] | Rewrite the limit | \\[\\lim_{h\\to0}\\frac{\\sin h}{\\pi h}\\] | Take the constant outside | \\[\\frac1\\pi\\lim_{h\\to0}\\frac{\\sin h}{h}\\] | Use the sine limit | \\[\\frac1\\pi\\cdot1=\\frac1\\pi\\] | Final answer | \\[\\frac{1}{\\pi}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306379,
+    "tags": "",
+    "front": "Topic | Period of tangent | Recall the formula | \\[\\tan(\\pi+\\theta)={?}\\] | Question · NCERT Ex 12.1 Q22 | Evaluate \\(\\lim_{x\\to\\pi/2}\\dfrac{\\tan2x}{x-\\frac\\pi2}\\).",
+    "back": "Complete formula | \\[\\tan(\\pi+\\theta)=\\tan\\theta\\] | Question · NCERT Ex 12.1 Q22 | Evaluate \\(\\lim_{x\\to\\pi/2}\\dfrac{\\tan2x}{x-\\frac\\pi2}\\). | Worked solution | Substitute h | \\[x=\\frac\\pi2+h,\\quad h\\to0\\] | Rewrite the numerator angle | \\[\\tan2x=\\tan(\\pi+2h)\\] | Apply the identity | \\[\\tan(\\pi+2h)=\\tan2h\\] | Rewrite the limit | \\[\\lim_{h\\to0}\\frac{\\tan2h}{h}\\] | Insert the factor 2 | \\[2\\lim_{h\\to0}\\frac{\\tan2h}{2h}\\] | Use the tangent limit | \\[2\\cdot1=2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306381,
+    "tags": "",
+    "front": "Topic | Cosecant minus cotangent | Recall the formula | \\[\\csc x-\\cot x={?}\\]Use half the angle. | Question · NCERT Ex 12.1 Q21 | Evaluate \\(\\lim_{x\\to0}(\\csc x-\\cot x)\\).",
+    "back": "Complete formula | \\[\\csc x-\\cot x=\\tan\\frac x2\\] | Question · NCERT Ex 12.1 Q21 | Evaluate \\(\\lim_{x\\to0}(\\csc x-\\cot x)\\). | Worked solution | Write with sine and cosine | \\[\\csc x-\\cot x=\\frac{1-\\cos x}{\\sin x}\\] | Use half angle forms | \\[\\frac{2\\sin^2(x/2)}{2\\sin(x/2)\\cos(x/2)}\\] | Cancel the common factor | \\[\\tan\\frac x2\\] | Substitute x = 0 | \\[\\tan0=0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306383,
+    "tags": "",
+    "front": "Topic | Secant fraction in cosine form | Recall the formula | \\[\\frac{\\sec x-1}{\\sec x+1}={?}\\]Use cosine only. | Question · NCERT Misc Q18 | Differentiate \\(\\dfrac{\\sec x-1}{\\sec x+1}\\).",
+    "back": "Complete formula | \\[\\frac{\\sec x-1}{\\sec x+1}=\\frac{1-\\cos x}{1+\\cos x}\\] | Question · NCERT Misc Q18 | Differentiate \\(\\dfrac{\\sec x-1}{\\sec x+1}\\). | Worked solution | Write secant with cosine and multiply through by cos x | \\[y=\\frac{1-\\cos x}{1+\\cos x}\\] | Use the quotient rule | \\[\\frac{\\sin x(1+\\cos x)-(1-\\cos x)(-\\sin x)}{(1+\\cos x)^2}\\] | Expand the top | \\[\\frac{\\sin x+\\sin x\\cos x+\\sin x-\\sin x\\cos x}{(1+\\cos x)^2}\\] | Collect terms | \\[\\frac{2\\sin x}{(1+\\cos x)^2}\\] | Final answer | \\[\\frac{2\\sin x}{(1+\\cos x)^2}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306385,
+    "tags": "",
+    "front": "Topic | Sine minus cosine as one sine | Recall the formula | \\[\\sin x-\\cos x={?}\\]Write as a single shifted sine. | Question · PDF K2 | Evaluate \\(\\lim_{x\\to\\pi/4}\\dfrac{\\sin x-\\cos x}{x-\\frac\\pi4}\\).",
+    "back": "Complete formula | \\[\\sin x-\\cos x=\\sqrt2\\sin\\left(x-\\frac\\pi4\\right)\\] | Question · PDF K2 | Evaluate \\(\\lim_{x\\to\\pi/4}\\dfrac{\\sin x-\\cos x}{x-\\frac\\pi4}\\). | Worked solution | Apply the identity | \\[\\lim_{x\\to\\pi/4}\\frac{\\sqrt2\\sin\\left(x-\\frac\\pi4\\right)}{x-\\frac\\pi4}\\] | Substitute h | \\[h=x-\\frac\\pi4,\\quad h\\to0\\] | Rewrite | \\[\\sqrt2\\lim_{h\\to0}\\frac{\\sin h}{h}\\] | Use the sine limit | \\[\\sqrt2\\cdot1=\\sqrt2\\] | Final answer | \\[\\sqrt{2}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306387,
+    "tags": "",
+    "front": "Topic | Area of a circular sector | Recall the formula | \\[\\text{Area of a sector of radius }r,\\text{ angle }\\theta={?}\\]\\(\\theta\\) in radians. | Question · PDF Result 3 | Find the area of a sector of the unit circle with angle \\(x\\) radians.",
+    "back": "Complete formula | \\[\\text{Area}=\\frac12r^2\\theta\\] | Question · PDF Result 3 | Find the area of a sector of the unit circle with angle \\(x\\) radians. | Worked solution | Identify the values | \\[r=1,\\quad\\theta=x\\] | Substitute | \\[\\frac12(1)^2x\\] | Simplify | \\[\\frac x2\\] | Final answer | \\[\\frac{x}{2}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306389,
+    "tags": "",
+    "front": "Topic | Standard value: sine at 30 degrees | Recall the formula | \\[\\sin\\frac{\\pi}{6}={?}\\] | Question · PDF E5 | Find the value of \\(2\\sin^2x+\\sin x+1\\) at \\(x=\\dfrac{\\pi}{6}\\).",
+    "back": "Complete formula | \\[\\sin\\frac{\\pi}{6}=\\frac12\\] | Question · PDF E5 | Find the value of \\(2\\sin^2x+\\sin x+1\\) at \\(x=\\dfrac{\\pi}{6}\\). | Worked solution | Use the standard value | \\[\\sin\\frac\\pi6=\\frac12\\] | Substitute | \\[2\\left(\\frac12\\right)^2+\\frac12+1\\] | Square | \\[2\\cdot\\frac14+\\frac12+1\\] | Multiply | \\[\\frac12+\\frac12+1\\] | Add | \\[2\\] | Final answer | \\[2\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306391,
+    "tags": "",
+    "front": "Topic | Standard value: cosine at 60 degrees | Recall the formula | \\[\\cos\\frac{\\pi}{3}={?}\\] | Question · PDF D2 P12 | Find the slope of the tangent to \\(y=\\sin x\\) at \\(x=\\dfrac{\\pi}{3}\\).",
+    "back": "Complete formula | \\[\\cos\\frac{\\pi}{3}=\\frac12\\] | Question · PDF D2 P12 | Find the slope of the tangent to \\(y=\\sin x\\) at \\(x=\\dfrac{\\pi}{3}\\). | Worked solution | Differentiate | \\[\\frac{dy}{dx}=\\cos x\\] | Put x = pi/3 | \\[\\cos\\frac\\pi3=\\frac12\\] | Final answer | \\[\\frac{1}{2}\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306393,
+    "tags": "",
+    "front": "Topic | Standard value: sine and cosine at 45 degrees | Recall the formula | \\[\\sin\\frac{\\pi}{4}=\\cos\\frac{\\pi}{4}={?}\\] | Question · PDF Solved Ex 42 | If \\(f(x)=\\sin x+\\cos x\\), find \\(f'\\left(\\dfrac\\pi4\\right)\\).",
+    "back": "Complete formula | \\[\\sin\\frac{\\pi}{4}=\\cos\\frac{\\pi}{4}=\\frac{1}{\\sqrt2}\\] | Question · PDF Solved Ex 42 | If \\(f(x)=\\sin x+\\cos x\\), find \\(f'\\left(\\dfrac\\pi4\\right)\\). | Worked solution | Differentiate | \\[f'(x)=\\cos x-\\sin x\\] | Put x = pi/4 | \\[f'\\left(\\frac\\pi4\\right)=\\cos\\frac\\pi4-\\sin\\frac\\pi4\\] | Use the standard values | \\[\\frac{1}{\\sqrt2}-\\frac{1}{\\sqrt2}\\] | Subtract | \\[0\\] | Final answer | \\[0\\]"
+  },
+  {
+    "sub": "6 Identities and Standard Values",
+    "nid": 1798585306395,
+    "tags": "",
+    "front": "Topic | Standard values at zero and pi | Recall the formula | \\[\\sin0,\\ \\cos0,\\ \\sin\\pi,\\ \\cos\\pi={?}\\]Give all four in order. | Question · PDF Fig. 7 | Find the slope of \\(y=\\sin x\\) at \\(x=0\\) and at \\(x=\\pi\\).",
+    "back": "Complete formula | \\[\\sin0=0,\\ \\cos0=1,\\ \\sin\\pi=0,\\ \\cos\\pi=-1\\] | Question · PDF Fig. 7 | Find the slope of \\(y=\\sin x\\) at \\(x=0\\) and at \\(x=\\pi\\). | Worked solution | Differentiate | \\[\\frac{dy}{dx}=\\cos x\\] | Put x = 0 | \\[\\cos0=1\\] | Put x = pi | \\[\\cos\\pi=-1\\] | Final answer | \\[1\\text{ and }-1\\]"
+  }
+]

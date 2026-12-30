@@ -1,0 +1,56 @@
+1. [lim-001] (1. Limit Concept & Algebra) Existence condition for a limit => \lim_{x \to a^-} f(x) = \lim_{x \to a^+} f(x) = l
+2. [lim-002] (1. Limit Concept & Algebra) Sum and difference rule for limits => \lim_{x \to a} \bigl[f(x) \pm g(x)\bigr] = \lim_{x \to a} f(x) \pm \lim_{x \to a} g(x)
+3. [lim-003] (1. Limit Concept & Algebra) Product rule for limits => \lim_{x \to a} \bigl[f(x) \cdot g(x)\bigr] = \lim_{x \to a} f(x) \cdot \lim_{x \to a} g(x)
+4. [lim-005] (1. Limit Concept & Algebra) Quotient rule for limits => \lim_{x \to a} \frac{f(x)}{g(x)} = \frac{\lim_{x \to a} f(x)}{\lim_{x \to a} g(x)}
+5. [lim-007] (1. Limit Concept & Algebra) Rational \(0/0\) form factor-and-cancel => \lim_{x \to a} \frac{(x - a)p(x)}{(x - a)q(x)} = \lim_{x \to a} \frac{p(x)}{q(x)}
+6. [lim-009] (1. Limit Concept & Algebra) Modulus sign jump \(\frac{|x - a|}{x - a}\) => \text{LHL} = -1 \ne 1 = \text{RHL} \implies \text{limit does not exist}
+7. [lim-010] (2. Algebraic Standard Limits) Standard algebraic power limit => \lim_{x \to a} \frac{x^n - a^n}{x - a} = n a^{n-1}
+8. [lim-011] (2. Algebraic Standard Limits) Shifted power limit at \(x = 0\) => \lim_{x \to 0} \frac{(1 + x)^n - 1}{x} = n
+9. [lim-012] (2. Algebraic Standard Limits) Ratio of power differences => \lim_{x \to a} \frac{x^m - a^m}{x^n - a^n} = \frac{m}{n} a^{m-n}
+10. [lim-013] (2. Algebraic Standard Limits) Square-root difference limit => \lim_{x \to a} \frac{\sqrt{x} - \sqrt{a}}{x - a} = \frac{1}{2\sqrt{a}}
+11. [lim-015] (3. Trigonometric Limits & Identities) Sandwich (Squeeze) Theorem => \lim_{x \to a} g(x) = l
+12. [lim-016] (3. Trigonometric Limits & Identities) Fundamental sine limit => \lim_{x \to 0} \frac{\sin x}{x} = 1
+13. [lim-017] (3. Trigonometric Limits & Identities) Fundamental tangent limit => \lim_{x \to 0} \frac{\tan x}{x} = 1
+14. [lim-018] (3. Trigonometric Limits & Identities) First cosine limit \(\frac{1 - \cos x}{x}\) => \lim_{x \to 0} \frac{1 - \cos x}{x} = 0
+15. [lim-019] (3. Trigonometric Limits & Identities) Second cosine limit \(\frac{1 - \cos x}{x^2}\) => \lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2}
+16. [lim-020] (3. Trigonometric Limits & Identities) Cosine limit at \(x = 0\) => \lim_{x \to 0} \cos x = 1
+17. [lim-021] (3. Trigonometric Limits & Identities) Scaled sine limit \(\frac{\sin ax}{bx}\) => \lim_{x \to 0} \frac{\sin ax}{bx} = \frac{a}{b}
+18. [lim-022] (3. Trigonometric Limits & Identities) Ratio of scaled sines \(\frac{\sin ax}{\sin bx}\) => \lim_{x \to 0} \frac{\sin ax}{\sin bx} = \frac{a}{b}
+19. [lim-023] (3. Trigonometric Limits & Identities) Mixed sine-tangent ratio \(\frac{\tan ax}{\sin bx}\) => \lim_{x \to 0} \frac{\tan ax}{\sin bx} = \frac{a}{b}
+20. [lim-024] (3. Trigonometric Limits & Identities) Difference of cosines limit => \lim_{x \to 0} \frac{\cos ax - \cos bx}{x^2} = \frac{b^2 - a^2}{2}
+21. [lim-025] (3. Trigonometric Limits & Identities) Half-angle identity \(1 - \cos 2\theta\) => 1 - \cos 2\theta = 2\sin^2\theta
+22. [lim-026] (3. Trigonometric Limits & Identities) Sum-to-product identity \(\sin C - \sin D\) => \sin C - \sin D = 2\cos\!\left(\frac{C + D}{2}\right)\sin\!\left(\frac{C - D}{2}\right)
+23. [lim-027] (3. Trigonometric Limits & Identities) Sum-to-product identity \(\cos C - \cos D\) => \cos C - \cos D = -2\sin\!\left(\frac{C + D}{2}\right)\sin\!\left(\frac{C - D}{2}\right)
+24. [lim-028] (3. Trigonometric Limits & Identities) Shifted angle identity \(\sin x - \cos x\) => \sin x - \cos x = \sqrt{2}\sin\!\left(x - \frac{\pi}{4}\right)
+25. [lim-029] (4. Exp & Log Limits) Standard natural exponential limit => \lim_{x \to 0} \frac{e^x - 1}{x} = 1
+26. [lim-030] (4. Exp & Log Limits) General exponential limit => \lim_{x \to 0} \frac{a^x - 1}{x} = \log a
+27. [lim-031] (4. Exp & Log Limits) Standard natural logarithm limit => \lim_{x \to 0} \frac{\log(1 + x)}{x} = 1
+28. [lim-032] (4. Exp & Log Limits) Scaled exponential limit => \lim_{x \to 0} \frac{e^{ax} - 1}{x} = a
+29. [lim-033] (4. Exp & Log Limits) Difference of exponentials limit => \lim_{x \to 0} \frac{a^x - b^x}{x} = \log\!\left(\frac{a}{b}\right)
+30. [lim-034] (5. First Principle & Rate of Change) Average rate of change on \([x, x+h]\) => \text{Avg rate} = \frac{f(x + h) - f(x)}{h}
+31. [lim-035] (5. First Principle & Rate of Change) Derivative at a point (slope of tangent) => f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}
+32. [lim-036] (5. First Principle & Rate of Change) Derivative from first principle => f'(x) = \lim_{h \to 0} \frac{f(x + h) - f(x)}{h}
+33. [lim-037] (5. First Principle & Rate of Change) Equation of tangent line at \(x = a\) => y - f(a) = f'(a)(x - a)
+34. [lim-038] (5. First Principle & Rate of Change) Instantaneous velocity => v(t) = \frac{ds}{dt}
+35. [lim-039] (5. First Principle & Rate of Change) Power rule \(\frac{d}{dx}(x^n)\) => \frac{d}{dx}(x^n) = nx^{n-1}
+36. [lim-040] (5. First Principle & Rate of Change) Derivative of \(\frac{1}{x}\) => \frac{d}{dx}\left(\frac{1}{x}\right) = -\frac{1}{x^2}
+37. [lim-041] (5. First Principle & Rate of Change) Derivative of \(\sqrt{x}\) => \frac{d}{dx}\left(\sqrt{x}\right) = \frac{1}{2\sqrt{x}}
+38. [lim-042] (5. First Principle & Rate of Change) Derivative of \((ax + b)^n\) => \frac{d}{dx}(ax + b)^n = na(ax + b)^{n-1}
+39. [lim-044] (6. Derivative Rules & Trig Derivatives) Sum/difference and scalar rule => (u \pm v)' = u' \pm v',\quad (ku)' = ku'
+40. [lim-045] (6. Derivative Rules & Trig Derivatives) Product (Leibniz) rule => (uv)' = u'v + uv'
+41. [lim-046] (6. Derivative Rules & Trig Derivatives) Quotient rule => \left(\frac{u}{v}\right)' = \frac{u'v - uv'}{v^2}
+42. [lim-047] (6. Derivative Rules & Trig Derivatives) Derivative of \(\sin x\) => \frac{d}{dx}(\sin x) = \cos x
+43. [lim-048] (6. Derivative Rules & Trig Derivatives) Derivative of \(\cos x\) => \frac{d}{dx}(\cos x) = -\sin x
+44. [lim-049] (6. Derivative Rules & Trig Derivatives) Derivative of \(\tan x\) => \frac{d}{dx}(\tan x) = \sec^2 x
+45. [lim-050] (6. Derivative Rules & Trig Derivatives) Derivative of \(\cot x\) => \frac{d}{dx}(\cot x) = -\csc^2 x
+46. [lim-051] (6. Derivative Rules & Trig Derivatives) Derivative of \(\sec x\) => \frac{d}{dx}(\sec x) = \sec x \tan x
+47. [lim-052] (6. Derivative Rules & Trig Derivatives) Derivative of \(\csc x\) => \frac{d}{dx}(\csc x) = -\csc x \cot x
+48. [lim-053] (6. Derivative Rules & Trig Derivatives) Power of sine \(\frac{d}{dx}(\sin^n x)\) => \frac{d}{dx}(\sin^n x) = n\sin^{n-1} x \cos x
+49. [lim-056] (3. Trigonometric Limits & Identities) Sandwich Proof Inequality for \(\frac{\sin x}{x}\) => \cos x < \frac{\sin x}{x} < 1 \quad \left(0 < |x| < \frac{\pi}{2}\right)
+50. [lim-057] (5. First Principle & Rate of Change) Difference Quotient Limit at \(x = 1\) => \lim_{h \to 0} \frac{f(1 + h) - f(1)}{h} = f'(1)
+51. [lim-058] (4. Exp & Log Limits) One-Sided Behavior of \(e^{-1/(x-a)}\cos\!\left(\frac{1}{x-a}\right)\) => \text{RHL} = 0, \quad \text{LHL does not exist} \implies \text{limit does not exist}
+52. [lim-059] (3. Trigonometric Limits & Identities) Sector Area and SAS Triangle Area Formulas => A_{\text{sector}} = \frac{1}{2}r^2\theta,\qquad A_{\triangle} = \frac{1}{2}ab\sin\theta
+53. [lim-060] (3. Trigonometric Limits & Identities) Allied Angle Reductions (Class 11 ASTC) => \sin(\pi - x) = \sin x,\quad \cos(\pi - x) = -\cos x,\quad \sin\!\left(\frac{\pi}{2} - x\right) = \cos x,\quad \tan(\pi + x) = \tan x
+54. [lim-061] (3. Trigonometric Limits & Identities) Zero Times Bounded Function Limit Corollary => \lim_{x \to a} f(x)g(x) = 0
+55. [lim-062] (2. Algebraic Standard Limits) Sum and Difference of Cubes Factorizations => a^3 - b^3 = (a - b)(a^2 + ab + b^2),\qquad a^3 + b^3 = (a + b)(a^2 - ab + b^2)
+56. [lim-063] (1. Limit Concept & Algebra) Method-Selection Map for \(\frac{0}{0}\) Limits => \text{Poly}\!\to\!\text{factor},\quad \sqrt{\phantom{x}}\!\to\!\text{rationalize},\quad x^n-a^n\!\to\!na^{n-1},\quad x\to a\!\to\!\text{shift } h=x-a

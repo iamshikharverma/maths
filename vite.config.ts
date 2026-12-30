@@ -45,12 +45,14 @@ export default defineConfig(() => {
       hmr: process.env.DISABLE_HMR !== 'true',
       // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
-      // Vite rejects requests whose Host header is not localhost by default,
-      // which blocks the proxied v0 preview domains.
-      allowedHosts: ['.v0.build', '.v0.app', '.vercel.app'],
+      // Bind to 0.0.0.0:3000 for the AI Studio runtime.
+      host: '0.0.0.0',
+      port: 3000,
+      // Allow proxied preview/dev hosts (including AI Studio and Vercel domains).
+      allowedHosts: true as const,
     },
     preview: {
-      allowedHosts: ['.v0.build', '.v0.app', '.vercel.app'],
+      allowedHosts: true as const,
     },
   };
 });

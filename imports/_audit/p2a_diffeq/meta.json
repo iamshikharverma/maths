@@ -1,0 +1,131 @@
+[
+  {
+    "idx": 1,
+    "nid": 1798586192780,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region on the diagram.",
+      "",
+      "",
+      "Region 1 + Region 2 + Region 3 + Region 4 + Region 5 + Region 6 + Region 7",
+      ""
+    ],
+    "savedImages": [
+      "1_rm_media_0.webp",
+      "1_rm_media_0.webp"
+    ]
+  },
+  {
+    "idx": 2,
+    "nid": 1798586192782,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region on the diagram.",
+      "",
+      "",
+      "Region 1 + Region 4 + Region 5 + Region 6 + Region 7 + Region 8",
+      ""
+    ],
+    "savedImages": [
+      "2_rm_media_1.webp",
+      "2_rm_media_1.webp"
+    ]
+  },
+  {
+    "idx": 3,
+    "nid": 1798586192784,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region on the diagram.",
+      "",
+      "",
+      "Region 1 + Region 2 + Region 3 + Region 4",
+      ""
+    ],
+    "savedImages": [
+      "3_rm_media_2.webp",
+      "3_rm_media_2.webp"
+    ]
+  },
+  {
+    "idx": 4,
+    "nid": 1798586192786,
+    "model": "Ratta Maro Basic",
+    "tags": "",
+    "textFields": [
+      "",
+      "",
+      ""
+    ],
+    "savedImages": [
+      "4_rm_media_3.webp",
+      "4_rm_media_4.webp"
+    ]
+  },
+  {
+    "idx": 5,
+    "nid": 1798586192788,
+    "model": "Ratta Maro Image Occlusion",
+    "tags": "",
+    "textFields": [
+      "Identify the occluded region on the diagram.",
+      "",
+      "",
+      "Region 1 + Region 2 + Region 3 + Region 4 + Region 5 + Region 6 + Region 7 + Region 8",
+      ""
+    ],
+    "savedImages": [
+      "5_rm_media_5.webp",
+      "5_rm_media_5.webp"
+    ]
+  },
+  {
+    "idx": 6,
+    "nid": 1798586192790,
+    "model": "Ratta Maro Basic",
+    "tags": "",
+    "textFields": [
+      "",
+      "",
+      ""
+    ],
+    "savedImages": [
+      "6_rm_media_6.webp",
+      "6_rm_media_7.webp"
+    ]
+  },
+  {
+    "idx": 7,
+    "nid": 1798586192792,
+    "model": "Ratta Maro Basic",
+    "tags": "",
+    "textFields": [
+      "",
+      "",
+      ""
+    ],
+    "savedImages": [
+      "7_rm_media_8.webp",
+      "7_rm_media_9.webp",
+      "7_rm_media_10.webp"
+    ]
+  },
+  {
+    "idx": 8,
+    "nid": 1798586192794,
+    "model": "Ratta Maro Basic",
+    "tags": "",
+    "textFields": [
+      "",
+      "",
+      ""
+    ],
+    "savedImages": [
+      "8_rm_media_11.webp",
+      "8_rm_media_12.webp"
+    ]
+  }
+]
