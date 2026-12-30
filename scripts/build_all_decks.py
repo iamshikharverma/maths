@@ -38,6 +38,19 @@ from imported_int_lim import (
     IMPORTED_INT_CARDS,
     IMPORTED_LIM_CARDS,
 )
+from steps_clear_diffeq import CLEAR_STEPS_DIFFEQ
+from steps_clear_diff import CLEAR_STEPS_DIFF
+from steps_clear_integrals import CLEAR_STEPS_INTEGRALS
+from steps_clear_limits import CLEAR_STEPS_LIMITS
+from steps_clear_vectors import CLEAR_STEPS_VECTORS
+
+CLEAR_STEPS_BY_DECK: dict[str, dict[str, list[tuple[str, str]]]] = {
+    "diffeq-ch9": CLEAR_STEPS_DIFFEQ,
+    "differentiability-ch5": CLEAR_STEPS_DIFF,
+    "integrals-ch7": CLEAR_STEPS_INTEGRALS,
+    "limits-derivatives-ch12": CLEAR_STEPS_LIMITS,
+    "vector-algebra-ch10": CLEAR_STEPS_VECTORS,
+}
 
 PRIORITY_TAGS = ("in-syllabus", "exam-extra", "optional-ncert")
 
@@ -95,6 +108,10 @@ def prepare_cards(
         if (deck_id, card["id"]) in DETAILED_STEPS:
             card["steps"] = DETAILED_STEPS[(deck_id, card["id"])]
 
+        clear_map = CLEAR_STEPS_BY_DECK.get(deck_id, {})
+        if card["id"] in clear_map:
+            card["steps"] = clear_map[card["id"]]
+
         if len(card["steps"]) < 3:
             raise AssertionError(
                 f"[{deck_id}] Card {card['id']} has only {len(card['steps'])} steps (< 3 required)."
@@ -114,6 +131,15 @@ def prepare_cards(
     unused_ov = deck_ov_keys - active_ids
     if unused_ov:
         raise KeyError(f"[{deck_id}] Unused DETAILED_STEPS overrides: {sorted(unused_ov)}")
+
+    clear_map = CLEAR_STEPS_BY_DECK.get(deck_id)
+    if clear_map is not None:
+        unused_clear = set(clear_map) - active_ids
+        missing_clear = active_ids - set(clear_map)
+        if unused_clear:
+            raise KeyError(f"[{deck_id}] Unused CLEAR_STEPS overrides: {sorted(unused_clear)}")
+        if missing_clear:
+            raise KeyError(f"[{deck_id}] Missing CLEAR_STEPS overrides: {sorted(missing_clear)}")
 
     counts = {p: sum(1 for c in out if c["priority"] == p) for p in PRIORITY_TAGS}
     step_counts = [len(c["steps"]) for c in out]
